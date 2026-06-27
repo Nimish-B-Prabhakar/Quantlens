@@ -1,0 +1,502 @@
+{
+  "timestamp": "2026-03-03T15:24:31.201183",
+  "bert_model": "ProsusAI/finbert",
+  "llama_model": "llama3.2:3b",
+  "intent": {
+    "task": "intent_classification",
+    "queries": 150,
+    "bert": {
+      "total": 150,
+      "correct": 50,
+      "accuracy": 0.333,
+      "accuracy_pct": 33.3,
+      "macro_f1": 0.321,
+      "per_class": {
+        "portfolio_risk": {
+          "support": 15,
+          "precision": 0.283,
+          "recall": 0.867,
+          "f1": 0.426
+        },
+        "market_news": {
+          "support": 15,
+          "precision": 0.875,
+          "recall": 0.467,
+          "f1": 0.609
+        },
+        "asset_allocation": {
+          "support": 15,
+          "precision": 0.152,
+          "recall": 0.667,
+          "f1": 0.247
+        },
+        "retirement": {
+          "support": 15,
+          "precision": 1.0,
+          "recall": 0.067,
+          "f1": 0.125
+        },
+        "tax_strategy": {
+          "support": 15,
+          "precision": 1.0,
+          "recall": 0.133,
+          "f1": 0.235
+        },
+        "stock_research": {
+          "support": 15,
+          "precision": 0.5,
+          "recall": 0.067,
+          "f1": 0.118
+        },
+        "sector_analysis": {
+          "support": 15,
+          "precision": 0.5,
+          "recall": 0.067,
+          "f1": 0.118
+        },
+        "dividend_income": {
+          "support": 15,
+          "precision": 0.556,
+          "recall": 0.333,
+          "f1": 0.417
+        },
+        "debt_management": {
+          "support": 15,
+          "precision": 1.0,
+          "recall": 0.333,
+          "f1": 0.5
+        },
+        "unknown": {
+          "support": 15,
+          "precision": 0.556,
+          "recall": 0.333,
+          "f1": 0.417
+        }
+      },
+      "avg_time_ms": 57.5,
+      "model": "ProsusAI/finbert"
+    },
+    "llama": {
+      "total": 150,
+      "correct": 140,
+      "accuracy": 0.933,
+      "accuracy_pct": 93.3,
+      "macro_f1": 0.933,
+      "per_class": {
+        "portfolio_risk": {
+          "support": 15,
+          "precision": 1.0,
+          "recall": 0.933,
+          "f1": 0.966
+        },
+        "market_news": {
+          "support": 15,
+          "precision": 0.824,
+          "recall": 0.933,
+          "f1": 0.875
+        },
+        "asset_allocation": {
+          "support": 15,
+          "precision": 0.875,
+          "recall": 0.933,
+          "f1": 0.903
+        },
+        "retirement": {
+          "support": 15,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "tax_strategy": {
+          "support": 15,
+          "precision": 1.0,
+          "recall": 0.933,
+          "f1": 0.966
+        },
+        "stock_research": {
+          "support": 15,
+          "precision": 1.0,
+          "recall": 0.733,
+          "f1": 0.846
+        },
+        "sector_analysis": {
+          "support": 15,
+          "precision": 0.875,
+          "recall": 0.933,
+          "f1": 0.903
+        },
+        "dividend_income": {
+          "support": 15,
+          "precision": 0.938,
+          "recall": 1.0,
+          "f1": 0.968
+        },
+        "debt_management": {
+          "support": 15,
+          "precision": 1.0,
+          "recall": 0.933,
+          "f1": 0.966
+        },
+        "unknown": {
+          "support": 15,
+          "precision": 0.882,
+          "recall": 1.0,
+          "f1": 0.938
+        }
+      },
+      "avg_time_ms": 621.2,
+      "model": "llama3.2:3b"
+    },
+    "disagreements": {
+      "both_correct": 48,
+      "bert_wins": 2,
+      "llama_wins": 92,
+      "both_wrong": 8,
+      "bert_win_details": [
+        {
+          "query": "is my mix of stocks and bonds appropriate for my age",
+          "expected": "portfolio_risk",
+          "bert": "portfolio_risk",
+          "llama": "asset_allocation",
+          "bert_conf": 0.1823
+        },
+        {
+          "query": "why is everything red today lol",
+          "expected": "market_news",
+          "bert": "market_news",
+          "llama": "unknown",
+          "bert_conf": 0.153
+        }
+      ],
+      "llama_win_details": [
+        {
+          "query": "is having 40% in tech stocks a problem",
+          "expected": "portfolio_risk",
+          "bert": "asset_allocation",
+          "llama": "portfolio_risk",
+          "bert_conf": 0.1538
+        },
+        {
+          "query": "I just checked and I'm down 15% this month should I be worried",
+          "expected": "portfolio_risk",
+          "bert": "market_news",
+          "llama": "portfolio_risk",
+          "bert_conf": 0.1619
+        },
+        {
+          "query": "did nvidia report earnings yet",
+          "expected": "market_news",
+          "bert": "portfolio_risk",
+          "llama": "market_news",
+          "bert_conf": 0.1423
+        },
+        {
+          "query": "the fed just announced something about rates, what is it",
+          "expected": "market_news",
+          "bert": "portfolio_risk",
+          "llama": "market_news",
+          "bert_conf": 0.1474
+        },
+        {
+          "query": "whats going on with crypto lately",
+          "expected": "market_news",
+          "bert": "portfolio_risk",
+          "llama": "market_news",
+          "bert_conf": 0.1578
+        },
+        {
+          "query": "saw something about apple on twitter, any actual news?",
+          "expected": "market_news",
+          "bert": "unknown",
+          "llama": "market_news",
+          "bert_conf": 0.1488
+        },
+        {
+          "query": "is the s&p 500 at all time highs right now",
+          "expected": "market_news",
+          "bert": "portfolio_risk",
+          "llama": "market_news",
+          "bert_conf": 0.1522
+        },
+        {
+          "query": "any updates on the china trade situation",
+          "expected": "market_news",
+          "bert": "portfolio_risk",
+          "llama": "market_news",
+          "bert_conf": 0.1578
+        },
+        {
+          "query": "whats the latest on the reddit meme stock situation",
+          "expected": "market_news",
+          "bert": "portfolio_risk",
+          "llama": "market_news",
+          "bert_conf": 0.1763
+        },
+        {
+          "query": "are there any IPOs coming up soon",
+          "expected": "market_news",
+          "bert": "portfolio_risk",
+          "llama": "market_news",
+          "bert_conf": 0.1492
+        },
+        {
+          "query": "whats a good portfolio breakdown for someone my age (32)",
+          "expected": "asset_allocation",
+          "bert": "portfolio_risk",
+          "llama": "asset_allocation",
+          "bert_conf": 0.1663
+        },
+        {
+          "query": "need to rebalance my portfolio, what percentages make sense",
+          "expected": "asset_allocation",
+          "bert": "portfolio_risk",
+          "llama": "asset_allocation",
+          "bert_conf": 0.1635
+        },
+        {
+          "query": "my 401k has too many options, what allocation should i pick",
+          "expected": "asset_allocation",
+          "bert": "portfolio_risk",
+          "llama": "asset_allocation",
+          "bert_conf": 0.168
+        },
+        {
+          "query": "should my taxable account have a different allocation than my IRA",
+          "expected": "asset_allocation",
+          "bert": "portfolio_risk",
+          "llama": "asset_allocation",
+          "bert_conf": 0.1722
+        },
+        {
+          "query": "when can i actually afford to retire",
+          "expected": "retirement",
+          "bert": "asset_allocation",
+          "llama": "retirement",
+          "bert_conf": 0.1622
+        },
+        {
+          "query": "should i do roth or traditional 401k",
+          "expected": "retirement",
+          "bert": "portfolio_risk",
+          "llama": "retirement",
+          "bert_conf": 0.1523
+        },
+        {
+          "query": "how much do i need saved to retire at 55",
+          "expected": "retirement",
+          "bert": "asset_allocation",
+          "llama": "retirement",
+          "bert_conf": 0.1399
+        },
+        {
+          "query": "my company matches 401k up to 6%, should i max it out",
+          "expected": "retirement",
+          "bert": "asset_allocation",
+          "llama": "retirement",
+          "bert_conf": 0.1991
+        },
+        {
+          "query": "whats the difference between a roth ira and regular ira",
+          "expected": "retirement",
+          "bert": "asset_allocation",
+          "llama": "retirement",
+          "bert_conf": 0.164
+        },
+        {
+          "query": "i'm 50 and have barely saved for retirement, am i screwed",
+          "expected": "retirement",
+          "bert": "portfolio_risk",
+          "llama": "retirement",
+          "bert_conf": 0.1356
+        }
+      ]
+    },
+    "speedup_factor": 10.8
+  },
+  "event_type": {
+    "task": "event_type_classification",
+    "events": 15,
+    "bert": {
+      "correct": 12,
+      "accuracy_pct": 80.0,
+      "predictions": [
+        {
+          "query": "NVIDIA reports Q4 earnings with revenue of $22.1 billion, beating estimates by 2",
+          "expected": "earnings_surprise",
+          "predicted": "earnings_surprise",
+          "confidence": 0.3092
+        },
+        {
+          "query": "Apple announces M3 MacBook Pro with 40% faster performance than M2, powered by 3",
+          "expected": "product_launch",
+          "predicted": "product_launch",
+          "confidence": 0.2305
+        },
+        {
+          "query": "Tesla cuts prices on Model Y by 15% across all markets to boost demand amid incr",
+          "expected": "pricing_change",
+          "predicted": "pricing_change",
+          "confidence": 0.2067
+        },
+        {
+          "query": "Meta Platforms reports record advertising revenue, up 25% year-over-year, driven",
+          "expected": "earnings_surprise",
+          "predicted": "tech_breakthrough",
+          "confidence": 0.2446
+        },
+        {
+          "query": "TSMC announces plans to build a third semiconductor fab in Arizona, investing $6",
+          "expected": "partnership",
+          "predicted": "partnership",
+          "confidence": 0.2447
+        },
+        {
+          "query": "Eli Lilly's weight loss drug Zepbound shows 25% body weight reduction in Phase 3",
+          "expected": "product_launch",
+          "predicted": "earnings_surprise",
+          "confidence": 0.2083
+        },
+        {
+          "query": "Amazon Web Services announces 30% price reduction on core compute and storage se",
+          "expected": "pricing_change",
+          "predicted": "pricing_change",
+          "confidence": 0.194
+        },
+        {
+          "query": "EU imposes $15 billion antitrust fine on Google for search monopoly practices an",
+          "expected": "regulatory_action",
+          "predicted": "regulatory_action",
+          "confidence": 0.3134
+        },
+        {
+          "query": "JPMorgan Chase reports record Q4 profit of $12.1 billion, investment banking rev",
+          "expected": "earnings_surprise",
+          "predicted": "earnings_surprise",
+          "confidence": 0.2351
+        },
+        {
+          "query": "Netflix adds 13 million subscribers in Q4, introduces ad-supported tier that bea",
+          "expected": "earnings_surprise",
+          "predicted": "tech_breakthrough",
+          "confidence": 0.2004
+        },
+        {
+          "query": "CrowdStrike suffers major global IT outage affecting 8.5 million Windows devices",
+          "expected": "supply_disruption",
+          "predicted": "supply_disruption",
+          "confidence": 0.4111
+        },
+        {
+          "query": "Visa reports cross-border transaction volumes up 18% as international travel ful",
+          "expected": "earnings_surprise",
+          "predicted": "earnings_surprise",
+          "confidence": 0.225
+        },
+        {
+          "query": "Exxon Mobil announces $60 billion acquisition of Pioneer Natural Resources, beco",
+          "expected": "merger_acquisition",
+          "predicted": "merger_acquisition",
+          "confidence": 0.2086
+        },
+        {
+          "query": "Microsoft invests $10 billion in OpenAI and integrates GPT-4 across all Office p",
+          "expected": "partnership",
+          "predicted": "partnership",
+          "confidence": 0.257
+        },
+        {
+          "query": "Walmart reports e-commerce sales growth of 23% and raises full-year guidance, on",
+          "expected": "earnings_surprise",
+          "predicted": "earnings_surprise",
+          "confidence": 0.2208
+        }
+      ]
+    },
+    "llama": {
+      "correct": 10,
+      "accuracy_pct": 66.7,
+      "predictions": [
+        {
+          "query": "NVIDIA reports Q4 earnings with revenue of $22.1 billion, beating estimates by 2",
+          "expected": "earnings_surprise",
+          "predicted": "earnings_surprise"
+        },
+        {
+          "query": "Apple announces M3 MacBook Pro with 40% faster performance than M2, powered by 3",
+          "expected": "product_launch",
+          "predicted": "product_launch"
+        },
+        {
+          "query": "Tesla cuts prices on Model Y by 15% across all markets to boost demand amid incr",
+          "expected": "pricing_change",
+          "predicted": "pricing_change"
+        },
+        {
+          "query": "Meta Platforms reports record advertising revenue, up 25% year-over-year, driven",
+          "expected": "earnings_surprise",
+          "predicted": "pricing_change"
+        },
+        {
+          "query": "TSMC announces plans to build a third semiconductor fab in Arizona, investing $6",
+          "expected": "partnership",
+          "predicted": "merger_acquisition"
+        },
+        {
+          "query": "Eli Lilly's weight loss drug Zepbound shows 25% body weight reduction in Phase 3",
+          "expected": "product_launch",
+          "predicted": "earnings_surprise"
+        },
+        {
+          "query": "Amazon Web Services announces 30% price reduction on core compute and storage se",
+          "expected": "pricing_change",
+          "predicted": "pricing_change"
+        },
+        {
+          "query": "EU imposes $15 billion antitrust fine on Google for search monopoly practices an",
+          "expected": "regulatory_action",
+          "predicted": "regulatory_action"
+        },
+        {
+          "query": "JPMorgan Chase reports record Q4 profit of $12.1 billion, investment banking rev",
+          "expected": "earnings_surprise",
+          "predicted": "earnings_surprise"
+        },
+        {
+          "query": "Netflix adds 13 million subscribers in Q4, introduces ad-supported tier that bea",
+          "expected": "earnings_surprise",
+          "predicted": "pricing_change"
+        },
+        {
+          "query": "CrowdStrike suffers major global IT outage affecting 8.5 million Windows devices",
+          "expected": "supply_disruption",
+          "predicted": "supply_disruption"
+        },
+        {
+          "query": "Visa reports cross-border transaction volumes up 18% as international travel ful",
+          "expected": "earnings_surprise",
+          "predicted": "demand_increase"
+        },
+        {
+          "query": "Exxon Mobil announces $60 billion acquisition of Pioneer Natural Resources, beco",
+          "expected": "merger_acquisition",
+          "predicted": "merger_acquisition"
+        },
+        {
+          "query": "Microsoft invests $10 billion in OpenAI and integrates GPT-4 across all Office p",
+          "expected": "partnership",
+          "predicted": "partnership"
+        },
+        {
+          "query": "Walmart reports e-commerce sales growth of 23% and raises full-year guidance, on",
+          "expected": "earnings_surprise",
+          "predicted": "earnings_surprise"
+        }
+      ]
+    },
+    "google_antitrust_test": {
+      "bert": "regulatory_action",
+      "llama": "regulatory_action",
+      "expected": "regulatory_action"
+    }
+  }
+}

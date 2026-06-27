@@ -1,0 +1,1454 @@
+{
+  "timestamp": "2026-02-24T09:50:44.613149",
+  "model": "llama3.2:3b",
+  "total_queries": 150,
+  "ten_class": {
+    "total": 150,
+    "correct": 139,
+    "accuracy": 0.927,
+    "accuracy_pct": 92.7,
+    "macro_f1": 0.926,
+    "weighted_f1": 0.926,
+    "per_class": {
+      "portfolio_risk": {
+        "support": 15,
+        "true_positives": 14,
+        "false_positives": 0,
+        "false_negatives": 1,
+        "precision": 1.0,
+        "recall": 0.933,
+        "f1": 0.966
+      },
+      "market_news": {
+        "support": 15,
+        "true_positives": 14,
+        "false_positives": 3,
+        "false_negatives": 1,
+        "precision": 0.824,
+        "recall": 0.933,
+        "f1": 0.875
+      },
+      "asset_allocation": {
+        "support": 15,
+        "true_positives": 14,
+        "false_positives": 2,
+        "false_negatives": 1,
+        "precision": 0.875,
+        "recall": 0.933,
+        "f1": 0.903
+      },
+      "retirement": {
+        "support": 15,
+        "true_positives": 15,
+        "false_positives": 0,
+        "false_negatives": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "tax_strategy": {
+        "support": 15,
+        "true_positives": 14,
+        "false_positives": 0,
+        "false_negatives": 1,
+        "precision": 1.0,
+        "recall": 0.933,
+        "f1": 0.966
+      },
+      "stock_research": {
+        "support": 15,
+        "true_positives": 10,
+        "false_positives": 0,
+        "false_negatives": 5,
+        "precision": 1.0,
+        "recall": 0.667,
+        "f1": 0.8
+      },
+      "sector_analysis": {
+        "support": 15,
+        "true_positives": 14,
+        "false_positives": 2,
+        "false_negatives": 1,
+        "precision": 0.875,
+        "recall": 0.933,
+        "f1": 0.903
+      },
+      "dividend_income": {
+        "support": 15,
+        "true_positives": 15,
+        "false_positives": 1,
+        "false_negatives": 0,
+        "precision": 0.938,
+        "recall": 1.0,
+        "f1": 0.968
+      },
+      "debt_management": {
+        "support": 15,
+        "true_positives": 14,
+        "false_positives": 0,
+        "false_negatives": 1,
+        "precision": 1.0,
+        "recall": 0.933,
+        "f1": 0.966
+      },
+      "unknown": {
+        "support": 15,
+        "true_positives": 15,
+        "false_positives": 3,
+        "false_negatives": 0,
+        "precision": 0.833,
+        "recall": 1.0,
+        "f1": 0.909
+      }
+    },
+    "confusion_matrix": {
+      "portfolio_risk": {
+        "portfolio_risk": 14,
+        "market_news": 0,
+        "asset_allocation": 1,
+        "retirement": 0,
+        "tax_strategy": 0,
+        "stock_research": 0,
+        "sector_analysis": 0,
+        "dividend_income": 0,
+        "debt_management": 0,
+        "unknown": 0
+      },
+      "market_news": {
+        "portfolio_risk": 0,
+        "market_news": 14,
+        "asset_allocation": 0,
+        "retirement": 0,
+        "tax_strategy": 0,
+        "stock_research": 0,
+        "sector_analysis": 0,
+        "dividend_income": 0,
+        "debt_management": 0,
+        "unknown": 1
+      },
+      "asset_allocation": {
+        "portfolio_risk": 0,
+        "market_news": 0,
+        "asset_allocation": 14,
+        "retirement": 0,
+        "tax_strategy": 0,
+        "stock_research": 0,
+        "sector_analysis": 0,
+        "dividend_income": 1,
+        "debt_management": 0,
+        "unknown": 0
+      },
+      "retirement": {
+        "portfolio_risk": 0,
+        "market_news": 0,
+        "asset_allocation": 0,
+        "retirement": 15,
+        "tax_strategy": 0,
+        "stock_research": 0,
+        "sector_analysis": 0,
+        "dividend_income": 0,
+        "debt_management": 0,
+        "unknown": 0
+      },
+      "tax_strategy": {
+        "portfolio_risk": 0,
+        "market_news": 0,
+        "asset_allocation": 1,
+        "retirement": 0,
+        "tax_strategy": 14,
+        "stock_research": 0,
+        "sector_analysis": 0,
+        "dividend_income": 0,
+        "debt_management": 0,
+        "unknown": 0
+      },
+      "stock_research": {
+        "portfolio_risk": 0,
+        "market_news": 2,
+        "asset_allocation": 0,
+        "retirement": 0,
+        "tax_strategy": 0,
+        "stock_research": 10,
+        "sector_analysis": 2,
+        "dividend_income": 0,
+        "debt_management": 0,
+        "unknown": 1
+      },
+      "sector_analysis": {
+        "portfolio_risk": 0,
+        "market_news": 1,
+        "asset_allocation": 0,
+        "retirement": 0,
+        "tax_strategy": 0,
+        "stock_research": 0,
+        "sector_analysis": 14,
+        "dividend_income": 0,
+        "debt_management": 0,
+        "unknown": 0
+      },
+      "dividend_income": {
+        "portfolio_risk": 0,
+        "market_news": 0,
+        "asset_allocation": 0,
+        "retirement": 0,
+        "tax_strategy": 0,
+        "stock_research": 0,
+        "sector_analysis": 0,
+        "dividend_income": 15,
+        "debt_management": 0,
+        "unknown": 0
+      },
+      "debt_management": {
+        "portfolio_risk": 0,
+        "market_news": 0,
+        "asset_allocation": 0,
+        "retirement": 0,
+        "tax_strategy": 0,
+        "stock_research": 0,
+        "sector_analysis": 0,
+        "dividend_income": 0,
+        "debt_management": 14,
+        "unknown": 1
+      },
+      "unknown": {
+        "portfolio_risk": 0,
+        "market_news": 0,
+        "asset_allocation": 0,
+        "retirement": 0,
+        "tax_strategy": 0,
+        "stock_research": 0,
+        "sector_analysis": 0,
+        "dividend_income": 0,
+        "debt_management": 0,
+        "unknown": 15
+      }
+    },
+    "avg_time_s": 0.61,
+    "total_time_s": 91.0,
+    "predictions": [
+      {
+        "query": "my portfolio feels really risky lately, am i in trouble?",
+        "expected": "portfolio_risk",
+        "predicted": "portfolio_risk",
+        "correct": true,
+        "confidence": "high",
+        "time_s": 3.98
+      },
+      {
+        "query": "what's the overall risk level of my investments",
+        "expected": "portfolio_risk",
+        "predicted": "portfolio_risk",
+        "correct": true,
+        "confidence": "high",
+        "time_s": 0.61
+      },
+      {
+        "query": "is having 40% in tech stocks a problem",
+        "expected": "portfolio_risk",
+        "predicted": "portfolio_risk",
+        "correct": true,
+        "confidence": "medium",
+        "time_s": 0.61
+      },
+      {
+        "query": "how exposed am I to a market crash right now",
+        "expected": "portfolio_risk",
+        "predicted": "portfolio_risk",
+        "correct": true,
+        "confidence": "high",
+        "time_s": 0.6
+      },
+      {
+        "query": "i feel like my portfolio could blow up, can you check",
+        "expected": "portfolio_risk",
+        "predicted": "portfolio_risk",
+        "correct": true,
+        "confidence": "high",
+        "time_s": 0.58
+      },
+      {
+        "query": "whats the beta on my current holdings",
+        "expected": "portfolio_risk",
+        "predicted": "portfolio_risk",
+        "correct": true,
+        "confidence": "medium",
+        "time_s": 0.59
+      },
+      {
+        "query": "are my investments too concentrated in one area",
+        "expected": "portfolio_risk",
+        "predicted": "portfolio_risk",
+        "correct": true,
+        "confidence": "medium",
+        "time_s": 0.59
+      },
+      {
+        "query": "how much could I lose in a bad month with what i have",
+        "expected": "portfolio_risk",
+        "predicted": "portfolio_risk",
+        "correct": true,
+        "confidence": "medium",
+        "time_s": 0.59
+      },
+      {
+        "query": "just inherited some stocks from my uncle, is this portfolio risky??",
+        "expected": "portfolio_risk",
+        "predicted": "portfolio_risk",
+        "correct": true,
+        "confidence": "medium",
+        "time_s": 0.59
+      },
+      {
+        "query": "rate my portfolio risk from 1-10",
+        "expected": "portfolio_risk",
+        "predicted": "portfolio_risk",
+        "correct": true,
+        "confidence": "high",
+        "time_s": 0.57
+      },
+      {
+        "query": "i think i'm overweight in growth stocks, am i?",
+        "expected": "portfolio_risk",
+        "predicted": "portfolio_risk",
+        "correct": true,
+        "confidence": "medium",
+        "time_s": 0.59
+      },
+      {
+        "query": "is my mix of stocks and bonds appropriate for my age",
+        "expected": "portfolio_risk",
+        "predicted": "asset_allocation",
+        "correct": false,
+        "confidence": "medium",
+        "time_s": 0.56
+      },
+      {
+        "query": "how volatile has my portfolio been compared to the sp500",
+        "expected": "portfolio_risk",
+        "predicted": "portfolio_risk",
+        "correct": true,
+        "confidence": "high",
+        "time_s": 0.59
+      },
+      {
+        "query": "would my portfolio survive another 2008-style crash",
+        "expected": "portfolio_risk",
+        "predicted": "portfolio_risk",
+        "correct": true,
+        "confidence": "high",
+        "time_s": 0.6
+      },
+      {
+        "query": "I just checked and I'm down 15% this month should I be worried",
+        "expected": "portfolio_risk",
+        "predicted": "portfolio_risk",
+        "correct": true,
+        "confidence": "medium",
+        "time_s": 0.6
+      },
+      {
+        "query": "what happened to tesla stock today",
+        "expected": "market_news",
+        "predicted": "market_news",
+        "correct": true,
+        "confidence": "high",
+        "time_s": 0.58
+      },
+      {
+        "query": "any big news in the market this week?",
+        "expected": "market_news",
+        "predicted": "market_news",
+        "correct": true,
+        "confidence": "high",
+        "time_s": 0.58
+      },
+      {
+        "query": "did nvidia report earnings yet",
+        "expected": "market_news",
+        "predicted": "market_news",
+        "correct": true,
+        "confidence": "high",
+        "time_s": 0.58
+      },
+      {
+        "query": "the fed just announced something about rates, what is it",
+        "expected": "market_news",
+        "predicted": "market_news",
+        "correct": true,
+        "confidence": "high",
+        "time_s": 0.64
+      },
+      {
+        "query": "why is everything red today lol",
+        "expected": "market_news",
+        "predicted": "unknown",
+        "correct": false,
+        "confidence": "low",
+        "time_s": 0.56
+      },
+      {
+        "query": "whats going on with crypto lately",
+        "expected": "market_news",
+        "predicted": "market_news",
+        "correct": true,
+        "confidence": "medium",
+        "time_s": 0.58
+      },
+      {
+        "query": "saw something about apple on twitter, any actual news?",
+        "expected": "market_news",
+        "predicted": "market_news",
+        "correct": true,
+        "confidence": "medium",
+        "time_s": 0.57
+      },
+      {
+        "query": "is the s&p 500 at all time highs right now",
+        "expected": "market_news",
+        "predicted": "market_news",
+        "correct": true,
+        "confidence": "high",
+        "time_s": 0.56
+      },
+      {
+        "query": "what companies reported earnings this week",
+        "expected": "market_news",
+        "predicted": "market_news",
+        "correct": true,
+        "confidence": "high",
+        "time_s": 0.57
+      },
+      {
+        "query": "any updates on the china trade situation",
+        "expected": "market_news",
+        "predicted": "market_news",
+        "correct": true,
+        "confidence": "high",
+        "time_s": 0.55
+      },
+      {
+        "query": "why did bank stocks drop yesterday",
+        "expected": "market_news",
+        "predicted": "market_news",
+        "correct": true,
+        "confidence": "high",
+        "time_s": 0.55
+      },
+      {
+        "query": "i heard inflation numbers came out today?",
+        "expected": "market_news",
+        "predicted": "market_news",
+        "correct": true,
+        "confidence": "medium",
+        "time_s": 0.6
+      },
+      {
+        "query": "whats the latest on the reddit meme stock situation",
+        "expected": "market_news",
+        "predicted": "market_news",
+        "correct": true,
+        "confidence": "medium",
+        "time_s": 0.55
+      },
+      {
+        "query": "are there any IPOs coming up soon",
+        "expected": "market_news",
+        "predicted": "market_news",
+        "correct": true,
+        "confidence": "high",
+        "time_s": 0.58
+      },
+      {
+        "query": "oil prices seem crazy right now whats happening",
+        "expected": "market_news",
+        "predicted": "market_news",
+        "correct": true,
+        "confidence": "medium",
+        "time_s": 0.58
+      },
+      {
+        "query": "how should i split my money between stocks and bonds",
+        "expected": "asset_allocation",
+        "predicted": "asset_allocation",
+        "correct": true,
+        "confidence": "high",
+        "time_s": 0.58
+      },
+      {
+        "query": "i have 50k to invest, what should my allocation look like",
+        "expected": "asset_allocation",
+        "predicted": "asset_allocation",
+        "correct": true,
+        "confidence": "medium",
+        "time_s": 0.58
+      },
+      {
+        "query": "should i put more into international stocks or stay US only",
+        "expected": "asset_allocation",
+        "predicted": "asset_allocation",
+        "correct": true,
+        "confidence": "medium",
+        "time_s": 0.6
+      },
+      {
+        "query": "whats a good portfolio breakdown for someone my age (32)",
+        "expected": "asset_allocation",
+        "predicted": "asset_allocation",
+        "correct": true,
+        "confidence": "medium",
+        "time_s": 0.58
+      },
+      {
+        "query": "i'm 100% in stocks, should I add some bonds",
+        "expected": "asset_allocation",
+        "predicted": "asset_allocation",
+        "correct": true,
+        "confidence": "medium",
+        "time_s": 0.59
+      },
+      {
+        "query": "need to rebalance my portfolio, what percentages make sense",
+        "expected": "asset_allocation",
+        "predicted": "asset_allocation",
+        "correct": true,
+        "confidence": "high",
+        "time_s": 0.57
+      },
+      {
+        "query": "is 60/40 stocks to bonds still a good split these days",
+        "expected": "asset_allocation",
+        "predicted": "asset_allocation",
+        "correct": true,
+        "confidence": "medium",
+        "time_s": 0.56
+      },
+      {
+        "query": "how much of my portfolio should be in real estate",
+        "expected": "asset_allocation",
+        "predicted": "asset_allocation",
+        "correct": true,
+        "confidence": "medium",
+        "time_s": 0.56
+      },
+      {
+        "query": "should i have any gold or commodities in my mix",
+        "expected": "asset_allocation",
+        "predicted": "dividend_income",
+        "correct": false,
+        "confidence": "medium",
+        "time_s": 0.61
+      },
+      {
+        "query": "my 401k has too many options, what allocation should i pick",
+        "expected": "asset_allocation",
+        "predicted": "asset_allocation",
+        "correct": true,
+        "confidence": "medium",
+        "time_s": 0.56
+      },
+      {
+        "query": "i want a balanced portfolio but dont know what that means exactly",
+        "expected": "asset_allocation",
+        "predicted": "asset_allocation",
+        "correct": true,
+        "confidence": "medium",
+        "time_s": 0.57
+      },
+      {
+        "query": "is it dumb to put everything in one index fund like VTI",
+        "expected": "asset_allocation",
+        "predicted": "asset_allocation",
+        "correct": true,
+        "confidence": "medium",
+        "time_s": 0.57
+      },
+      {
+        "query": "how much cash should i keep vs invest",
+        "expected": "asset_allocation",
+        "predicted": "asset_allocation",
+        "correct": true,
+        "confidence": "medium",
+        "time_s": 0.58
+      },
+      {
+        "query": "I got a windfall of 200k, how do I spread this across investments",
+        "expected": "asset_allocation",
+        "predicted": "asset_allocation",
+        "correct": true,
+        "confidence": "high",
+        "time_s": 0.56
+      },
+      {
+        "query": "should my taxable account have a different allocation than my IRA",
+        "expected": "asset_allocation",
+        "predicted": "asset_allocation",
+        "correct": true,
+        "confidence": "high",
+        "time_s": 0.57
+      },
+      {
+        "query": "when can i actually afford to retire",
+        "expected": "retirement",
+        "predicted": "retirement",
+        "correct": true,
+        "confidence": "medium",
+        "time_s": 0.56
+      },
+      {
+        "query": "should i do roth or traditional 401k",
+        "expected": "retirement",
+        "predicted": "retirement",
+        "correct": true,
+        "confidence": "medium",
+        "time_s": 0.56
+      },
+      {
+        "query": "how much do i need saved to retire at 55",
+        "expected": "retirement",
+        "predicted": "retirement",
+        "correct": true,
+        "confidence": "medium",
+        "time_s": 0.55
+      },
+      {
+        "query": "is 2 million enough to retire on these days",
+        "expected": "retirement",
+        "predicted": "retirement",
+        "correct": true,
+        "confidence": "low",
+        "time_s": 0.57
+      },
+      {
+        "query": "my company matches 401k up to 6%, should i max it out",
+        "expected": "retirement",
+        "predicted": "retirement",
+        "correct": true,
+        "confidence": "high",
+        "time_s": 0.56
+      },
+      {
+        "query": "whats the difference between a roth ira and regular ira",
+        "expected": "retirement",
+        "predicted": "retirement",
+        "correct": true,
+        "confidence": "high",
+        "time_s": 0.58
+      },
+      {
+        "query": "i'm 50 and have barely saved for retirement, am i screwed",
+        "expected": "retirement",
+        "predicted": "retirement",
+        "correct": true,
+        "confidence": "high",
+        "time_s": 0.57
+      },
+      {
+        "query": "should i take social security at 62 or wait til 67",
+        "expected": "retirement",
+        "predicted": "retirement",
+        "correct": true,
+        "confidence": "high",
+        "time_s": 0.57
+      },
+      {
+        "query": "can i retire early with the 4% rule or is that outdated",
+        "expected": "retirement",
+        "predicted": "retirement",
+        "correct": true,
+        "confidence": "medium",
+        "time_s": 0.57
+      },
+      {
+        "query": "how do i set up a roth ira, never done this before",
+        "expected": "retirement",
+        "predicted": "retirement",
+        "correct": true,
+        "confidence": "medium",
+        "time_s": 0.56
+      },
+      {
+        "query": "my pension gives me 3k/month, do i still need to save more",
+        "expected": "retirement",
+        "predicted": "retirement",
+        "correct": true,
+        "confidence": "medium",
+        "time_s": 0.56
+      },
+      {
+        "query": "what should my retirement portfolio look like at age 60",
+        "expected": "retirement",
+        "predicted": "retirement",
+        "correct": true,
+        "confidence": "high",
+        "time_s": 0.56
+      },
+      {
+        "query": "should i rollover my old 401k to an IRA",
+        "expected": "retirement",
+        "predicted": "retirement",
+        "correct": true,
+        "confidence": "medium",
+        "time_s": 0.57
+      },
+      {
+        "query": "target date funds vs managing my own retirement portfolio?",
+        "expected": "retirement",
+        "predicted": "retirement",
+        "correct": true,
+        "confidence": "high",
+        "time_s": 0.56
+      },
+      {
+        "query": "i want to retire in 10 years, what do i need to do now",
+        "expected": "retirement",
+        "predicted": "retirement",
+        "correct": true,
+        "confidence": "high",
+        "time_s": 0.56
+      },
+      {
+        "query": "i have some losing stocks, should i sell them for tax purposes",
+        "expected": "tax_strategy",
+        "predicted": "tax_strategy",
+        "correct": true,
+        "confidence": "medium",
+        "time_s": 0.59
+      },
+      {
+        "query": "how does tax loss harvesting actually work",
+        "expected": "tax_strategy",
+        "predicted": "tax_strategy",
+        "correct": true,
+        "confidence": "high",
+        "time_s": 0.59
+      },
+      {
+        "query": "whats the capital gains tax if i sell stock i held for 2 years",
+        "expected": "tax_strategy",
+        "predicted": "tax_strategy",
+        "correct": true,
+        "confidence": "medium",
+        "time_s": 0.57
+      },
+      {
+        "query": "should i sell before or after december 31 for tax reasons",
+        "expected": "tax_strategy",
+        "predicted": "tax_strategy",
+        "correct": true,
+        "confidence": "high",
+        "time_s": 0.57
+      },
+      {
+        "query": "do i pay taxes on dividends even if i reinvest them",
+        "expected": "tax_strategy",
+        "predicted": "tax_strategy",
+        "correct": true,
+        "confidence": "medium",
+        "time_s": 0.58
+      },
+      {
+        "query": "what's the wash sale rule and how do i avoid it",
+        "expected": "tax_strategy",
+        "predicted": "tax_strategy",
+        "correct": true,
+        "confidence": "high",
+        "time_s": 0.57
+      },
+      {
+        "query": "is it better to hold index funds in my taxable or retirement account",
+        "expected": "tax_strategy",
+        "predicted": "asset_allocation",
+        "correct": false,
+        "confidence": "medium",
+        "time_s": 0.57
+      },
+      {
+        "query": "how much tax will i owe if i sell 50k worth of stock gains",
+        "expected": "tax_strategy",
+        "predicted": "tax_strategy",
+        "correct": true,
+        "confidence": "medium",
+        "time_s": 0.56
+      },
+      {
+        "query": "municipal bonds are tax free right? should i buy some",
+        "expected": "tax_strategy",
+        "predicted": "tax_strategy",
+        "correct": true,
+        "confidence": "medium",
+        "time_s": 0.56
+      },
+      {
+        "query": "my crypto gains are gonna kill me on taxes this year help",
+        "expected": "tax_strategy",
+        "predicted": "tax_strategy",
+        "correct": true,
+        "confidence": "medium",
+        "time_s": 0.54
+      },
+      {
+        "query": "whats the most tax efficient way to invest a large lump sum",
+        "expected": "tax_strategy",
+        "predicted": "tax_strategy",
+        "correct": true,
+        "confidence": "high",
+        "time_s": 0.57
+      },
+      {
+        "query": "should i do tax gain harvesting while im in a low bracket",
+        "expected": "tax_strategy",
+        "predicted": "tax_strategy",
+        "correct": true,
+        "confidence": "high",
+        "time_s": 0.59
+      },
+      {
+        "query": "can i deduct stock losses from my regular income",
+        "expected": "tax_strategy",
+        "predicted": "tax_strategy",
+        "correct": true,
+        "confidence": "high",
+        "time_s": 0.58
+      },
+      {
+        "query": "how do ETFs have better tax efficiency than mutual funds",
+        "expected": "tax_strategy",
+        "predicted": "tax_strategy",
+        "correct": true,
+        "confidence": "high",
+        "time_s": 0.58
+      },
+      {
+        "query": "i moved states, how does that affect my investment taxes",
+        "expected": "tax_strategy",
+        "predicted": "tax_strategy",
+        "correct": true,
+        "confidence": "medium",
+        "time_s": 0.58
+      },
+      {
+        "query": "give me a deep dive on NVIDIA as an investment",
+        "expected": "stock_research",
+        "predicted": "stock_research",
+        "correct": true,
+        "confidence": "high",
+        "time_s": 0.61
+      },
+      {
+        "query": "is apple still a good buy at this price",
+        "expected": "stock_research",
+        "predicted": "stock_research",
+        "correct": true,
+        "confidence": "medium",
+        "time_s": 0.6
+      },
+      {
+        "query": "what does teslas balance sheet look like",
+        "expected": "stock_research",
+        "predicted": "stock_research",
+        "correct": true,
+        "confidence": "high",
+        "time_s": 0.65
+      },
+      {
+        "query": "break down amazons revenue streams for me",
+        "expected": "stock_research",
+        "predicted": "sector_analysis",
+        "correct": false,
+        "confidence": "high",
+        "time_s": 0.59
+      },
+      {
+        "query": "how is microsoft doing financially compared to last year",
+        "expected": "stock_research",
+        "predicted": "market_news",
+        "correct": false,
+        "confidence": "high",
+        "time_s": 0.59
+      },
+      {
+        "query": "what's the PE ratio on google and is it overvalued",
+        "expected": "stock_research",
+        "predicted": "stock_research",
+        "correct": true,
+        "confidence": "high",
+        "time_s": 0.68
+      },
+      {
+        "query": "palantir seems interesting, whats the bull and bear case",
+        "expected": "stock_research",
+        "predicted": "stock_research",
+        "correct": true,
+        "confidence": "medium",
+        "time_s": 0.61
+      },
+      {
+        "query": "should i worry about meta's spending on the metaverse",
+        "expected": "stock_research",
+        "predicted": "market_news",
+        "correct": false,
+        "confidence": "medium",
+        "time_s": 0.55
+      },
+      {
+        "query": "whats costcos competitive advantage that makes it a good stock",
+        "expected": "stock_research",
+        "predicted": "stock_research",
+        "correct": true,
+        "confidence": "high",
+        "time_s": 0.59
+      },
+      {
+        "query": "give me the fundamentals on JPMorgan",
+        "expected": "stock_research",
+        "predicted": "stock_research",
+        "correct": true,
+        "confidence": "high",
+        "time_s": 0.59
+      },
+      {
+        "query": "is AMD a good competitor to nvidia or are they too far behind",
+        "expected": "stock_research",
+        "predicted": "sector_analysis",
+        "correct": false,
+        "confidence": "medium",
+        "time_s": 0.55
+      },
+      {
+        "query": "i keep hearing about PLTR, is it actually a good company",
+        "expected": "stock_research",
+        "predicted": "stock_research",
+        "correct": true,
+        "confidence": "medium",
+        "time_s": 0.63
+      },
+      {
+        "query": "what is shopifys growth rate and are they profitable yet",
+        "expected": "stock_research",
+        "predicted": "stock_research",
+        "correct": true,
+        "confidence": "high",
+        "time_s": 0.61
+      },
+      {
+        "query": "eli5 why berkshire hathaway is considered a safe investment",
+        "expected": "stock_research",
+        "predicted": "unknown",
+        "correct": false,
+        "confidence": "low",
+        "time_s": 0.53
+      },
+      {
+        "query": "crowdstrike vs palo alto networks, which is the better cybersecurity investment",
+        "expected": "stock_research",
+        "predicted": "stock_research",
+        "correct": true,
+        "confidence": "high",
+        "time_s": 0.6
+      },
+      {
+        "query": "how is the tech sector doing this year",
+        "expected": "sector_analysis",
+        "predicted": "sector_analysis",
+        "correct": true,
+        "confidence": "high",
+        "time_s": 0.57
+      },
+      {
+        "query": "are energy stocks a good bet right now",
+        "expected": "sector_analysis",
+        "predicted": "sector_analysis",
+        "correct": true,
+        "confidence": "medium",
+        "time_s": 0.57
+      },
+      {
+        "query": "whats the outlook for healthcare stocks in 2026",
+        "expected": "sector_analysis",
+        "predicted": "sector_analysis",
+        "correct": true,
+        "confidence": "medium",
+        "time_s": 0.57
+      },
+      {
+        "query": "is the AI hype making tech overvalued as a whole sector",
+        "expected": "sector_analysis",
+        "predicted": "sector_analysis",
+        "correct": true,
+        "confidence": "medium",
+        "time_s": 0.57
+      },
+      {
+        "query": "which sectors perform best during high inflation",
+        "expected": "sector_analysis",
+        "predicted": "sector_analysis",
+        "correct": true,
+        "confidence": "high",
+        "time_s": 0.56
+      },
+      {
+        "query": "should i be looking at defense stocks given whats happening globally",
+        "expected": "sector_analysis",
+        "predicted": "sector_analysis",
+        "correct": true,
+        "confidence": "medium",
+        "time_s": 0.57
+      },
+      {
+        "query": "how is the real estate sector being affected by interest rates",
+        "expected": "sector_analysis",
+        "predicted": "sector_analysis",
+        "correct": true,
+        "confidence": "high",
+        "time_s": 0.55
+      },
+      {
+        "query": "are financial stocks gonna benefit from higher rates or get hurt",
+        "expected": "sector_analysis",
+        "predicted": "market_news",
+        "correct": false,
+        "confidence": "medium",
+        "time_s": 0.58
+      },
+      {
+        "query": "whats happening with the semiconductor industry overall",
+        "expected": "sector_analysis",
+        "predicted": "sector_analysis",
+        "correct": true,
+        "confidence": "high",
+        "time_s": 0.56
+      },
+      {
+        "query": "renewable energy vs traditional energy, which sector has more upside",
+        "expected": "sector_analysis",
+        "predicted": "sector_analysis",
+        "correct": true,
+        "confidence": "medium",
+        "time_s": 0.58
+      },
+      {
+        "query": "consumer staples seem boring but are they good for this economy",
+        "expected": "sector_analysis",
+        "predicted": "sector_analysis",
+        "correct": true,
+        "confidence": "medium",
+        "time_s": 0.56
+      },
+      {
+        "query": "the EV sector has been getting crushed, is it time to buy",
+        "expected": "sector_analysis",
+        "predicted": "sector_analysis",
+        "correct": true,
+        "confidence": "medium",
+        "time_s": 0.57
+      },
+      {
+        "query": "biotech seems risky but high reward, whats the sector outlook",
+        "expected": "sector_analysis",
+        "predicted": "sector_analysis",
+        "correct": true,
+        "confidence": "medium",
+        "time_s": 0.57
+      },
+      {
+        "query": "are utilities a good defensive play right now",
+        "expected": "sector_analysis",
+        "predicted": "sector_analysis",
+        "correct": true,
+        "confidence": "medium",
+        "time_s": 0.56
+      },
+      {
+        "query": "which sector is most likely to outperform over the next 5 years",
+        "expected": "sector_analysis",
+        "predicted": "sector_analysis",
+        "correct": true,
+        "confidence": "high",
+        "time_s": 0.55
+      },
+      {
+        "query": "i want to live off dividends, how much do i need invested",
+        "expected": "dividend_income",
+        "predicted": "dividend_income",
+        "correct": true,
+        "confidence": "medium",
+        "time_s": 0.58
+      },
+      {
+        "query": "what are the best dividend stocks for reliable income",
+        "expected": "dividend_income",
+        "predicted": "dividend_income",
+        "correct": true,
+        "confidence": "high",
+        "time_s": 0.59
+      },
+      {
+        "query": "SCHD vs VYM, which dividend ETF is better",
+        "expected": "dividend_income",
+        "predicted": "dividend_income",
+        "correct": true,
+        "confidence": "high",
+        "time_s": 0.61
+      },
+      {
+        "query": "how does dividend reinvestment (DRIP) work exactly",
+        "expected": "dividend_income",
+        "predicted": "dividend_income",
+        "correct": true,
+        "confidence": "high",
+        "time_s": 0.59
+      },
+      {
+        "query": "whats a good dividend yield to look for, is 5% too high",
+        "expected": "dividend_income",
+        "predicted": "dividend_income",
+        "correct": true,
+        "confidence": "medium",
+        "time_s": 0.59
+      },
+      {
+        "query": "are dividend aristocrats actually worth investing in",
+        "expected": "dividend_income",
+        "predicted": "dividend_income",
+        "correct": true,
+        "confidence": "medium",
+        "time_s": 0.59
+      },
+      {
+        "query": "i need income from my portfolio, should i focus on dividends",
+        "expected": "dividend_income",
+        "predicted": "dividend_income",
+        "correct": true,
+        "confidence": "medium",
+        "time_s": 0.6
+      },
+      {
+        "query": "how much passive income can 500k generate from dividends",
+        "expected": "dividend_income",
+        "predicted": "dividend_income",
+        "correct": true,
+        "confidence": "high",
+        "time_s": 0.6
+      },
+      {
+        "query": "is it better to get dividends or growth stocks for long term",
+        "expected": "dividend_income",
+        "predicted": "dividend_income",
+        "correct": true,
+        "confidence": "medium",
+        "time_s": 0.62
+      },
+      {
+        "query": "what companies have the longest streak of increasing dividends",
+        "expected": "dividend_income",
+        "predicted": "dividend_income",
+        "correct": true,
+        "confidence": "high",
+        "time_s": 0.58
+      },
+      {
+        "query": "high yield dividend stocks seem tempting but are they traps",
+        "expected": "dividend_income",
+        "predicted": "dividend_income",
+        "correct": true,
+        "confidence": "medium",
+        "time_s": 0.6
+      },
+      {
+        "query": "can i build a portfolio that pays me 3k/month in dividends",
+        "expected": "dividend_income",
+        "predicted": "dividend_income",
+        "correct": true,
+        "confidence": "medium",
+        "time_s": 0.59
+      },
+      {
+        "query": "do REITs count as dividend investing? they seem to pay a lot",
+        "expected": "dividend_income",
+        "predicted": "dividend_income",
+        "correct": true,
+        "confidence": "high",
+        "time_s": 0.59
+      },
+      {
+        "query": "should i focus on dividend growth or current high yield",
+        "expected": "dividend_income",
+        "predicted": "dividend_income",
+        "correct": true,
+        "confidence": "high",
+        "time_s": 0.57
+      },
+      {
+        "query": "my dad swears by AT&T for dividends, is that still smart",
+        "expected": "dividend_income",
+        "predicted": "dividend_income",
+        "correct": true,
+        "confidence": "medium",
+        "time_s": 0.59
+      },
+      {
+        "query": "should i pay off my student loans or start investing",
+        "expected": "debt_management",
+        "predicted": "debt_management",
+        "correct": true,
+        "confidence": "high",
+        "time_s": 0.65
+      },
+      {
+        "query": "i have 20k in credit card debt, is investing right now stupid",
+        "expected": "debt_management",
+        "predicted": "debt_management",
+        "correct": true,
+        "confidence": "high",
+        "time_s": 0.59
+      },
+      {
+        "query": "my mortgage rate is 3%, should i pay it off early or invest the extra",
+        "expected": "debt_management",
+        "predicted": "debt_management",
+        "correct": true,
+        "confidence": "medium",
+        "time_s": 0.57
+      },
+      {
+        "query": "avalanche vs snowball method for paying off debt, which is smarter financially",
+        "expected": "debt_management",
+        "predicted": "debt_management",
+        "correct": true,
+        "confidence": "high",
+        "time_s": 0.59
+      },
+      {
+        "query": "is it ever okay to invest while you still have debt",
+        "expected": "debt_management",
+        "predicted": "debt_management",
+        "correct": true,
+        "confidence": "medium",
+        "time_s": 0.59
+      },
+      {
+        "query": "i owe 80k in student loans at 6%, should i refinance",
+        "expected": "debt_management",
+        "predicted": "debt_management",
+        "correct": true,
+        "confidence": "medium",
+        "time_s": 0.61
+      },
+      {
+        "query": "should i take money from my investments to pay off my car loan",
+        "expected": "debt_management",
+        "predicted": "debt_management",
+        "correct": true,
+        "confidence": "high",
+        "time_s": 0.59
+      },
+      {
+        "query": "my credit card is at 22% APR, should i do a balance transfer",
+        "expected": "debt_management",
+        "predicted": "debt_management",
+        "correct": true,
+        "confidence": "medium",
+        "time_s": 0.61
+      },
+      {
+        "query": "i have both a 401k match and credit card debt, what comes first",
+        "expected": "debt_management",
+        "predicted": "debt_management",
+        "correct": true,
+        "confidence": "medium",
+        "time_s": 0.6
+      },
+      {
+        "query": "does it make sense to get a personal loan to consolidate debt",
+        "expected": "debt_management",
+        "predicted": "debt_management",
+        "correct": true,
+        "confidence": "medium",
+        "time_s": 0.59
+      },
+      {
+        "query": "i'm debt free finally, now what do i do with the extra cash",
+        "expected": "debt_management",
+        "predicted": "unknown",
+        "correct": false,
+        "confidence": "low",
+        "time_s": 0.56
+      },
+      {
+        "query": "heloc rates are low, should i use one to invest in the market",
+        "expected": "debt_management",
+        "predicted": "debt_management",
+        "correct": true,
+        "confidence": "medium",
+        "time_s": 0.6
+      },
+      {
+        "query": "my partner wants to buy a house but we have 40k in loans, priorities?",
+        "expected": "debt_management",
+        "predicted": "debt_management",
+        "correct": true,
+        "confidence": "medium",
+        "time_s": 0.59
+      },
+      {
+        "query": "how do i balance paying off debt with saving for an emergency fund",
+        "expected": "debt_management",
+        "predicted": "debt_management",
+        "correct": true,
+        "confidence": "medium",
+        "time_s": 0.59
+      },
+      {
+        "query": "is it true that some debt is 'good debt' or is all debt bad",
+        "expected": "debt_management",
+        "predicted": "debt_management",
+        "correct": true,
+        "confidence": "medium",
+        "time_s": 0.59
+      },
+      {
+        "query": "whats the weather gonna be like tomorrow",
+        "expected": "unknown",
+        "predicted": "unknown",
+        "correct": true,
+        "confidence": "low",
+        "time_s": 0.54
+      },
+      {
+        "query": "can you write me a poem about money",
+        "expected": "unknown",
+        "predicted": "unknown",
+        "correct": true,
+        "confidence": "low",
+        "time_s": 0.53
+      },
+      {
+        "query": "how do i change a tire",
+        "expected": "unknown",
+        "predicted": "unknown",
+        "correct": true,
+        "confidence": "low",
+        "time_s": 0.54
+      },
+      {
+        "query": "tell me a joke",
+        "expected": "unknown",
+        "predicted": "unknown",
+        "correct": true,
+        "confidence": "low",
+        "time_s": 0.53
+      },
+      {
+        "query": "what should i have for dinner tonight",
+        "expected": "unknown",
+        "predicted": "unknown",
+        "correct": true,
+        "confidence": "low",
+        "time_s": 0.62
+      },
+      {
+        "query": "who won the super bowl last year",
+        "expected": "unknown",
+        "predicted": "unknown",
+        "correct": true,
+        "confidence": "low",
+        "time_s": 0.57
+      },
+      {
+        "query": "how do i train my dog to sit",
+        "expected": "unknown",
+        "predicted": "unknown",
+        "correct": true,
+        "confidence": "low",
+        "time_s": 0.62
+      },
+      {
+        "query": "what's the meaning of life",
+        "expected": "unknown",
+        "predicted": "unknown",
+        "correct": true,
+        "confidence": "low",
+        "time_s": 0.75
+      },
+      {
+        "query": "can you help me with my resume",
+        "expected": "unknown",
+        "predicted": "unknown",
+        "correct": true,
+        "confidence": "low",
+        "time_s": 0.79
+      },
+      {
+        "query": "translate this to spanish: hello how are you",
+        "expected": "unknown",
+        "predicted": "unknown",
+        "correct": true,
+        "confidence": "low",
+        "time_s": 0.63
+      },
+      {
+        "query": "whats a good netflix show to watch",
+        "expected": "unknown",
+        "predicted": "unknown",
+        "correct": true,
+        "confidence": "low",
+        "time_s": 0.62
+      },
+      {
+        "query": "how do i fix a leaky faucet",
+        "expected": "unknown",
+        "predicted": "unknown",
+        "correct": true,
+        "confidence": "low",
+        "time_s": 0.57
+      },
+      {
+        "query": "explain quantum physics to me",
+        "expected": "unknown",
+        "predicted": "unknown",
+        "correct": true,
+        "confidence": "low",
+        "time_s": 0.61
+      },
+      {
+        "query": "what year did world war 2 end",
+        "expected": "unknown",
+        "predicted": "unknown",
+        "correct": true,
+        "confidence": "low",
+        "time_s": 0.64
+      },
+      {
+        "query": "help me plan a vacation to italy",
+        "expected": "unknown",
+        "predicted": "unknown",
+        "correct": true,
+        "confidence": "low",
+        "time_s": 0.59
+      }
+    ]
+  },
+  "scaling": {
+    "3_class": {
+      "num_classes": 3,
+      "accuracy": 0.58,
+      "accuracy_pct": 58.0,
+      "macro_f1": 0.582,
+      "weighted_f1": 0.569
+    },
+    "6_class": {
+      "num_classes": 6,
+      "accuracy": 0.573,
+      "accuracy_pct": 57.3,
+      "macro_f1": 0.634,
+      "weighted_f1": 0.527
+    },
+    "10_class": {
+      "num_classes": 10,
+      "accuracy": 0.927,
+      "accuracy_pct": 92.7,
+      "macro_f1": 0.926,
+      "weighted_f1": 0.926
+    }
+  }
+}

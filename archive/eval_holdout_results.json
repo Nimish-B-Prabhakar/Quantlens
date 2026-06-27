@@ -1,0 +1,226 @@
+{
+  "timestamp": "2026-03-03T22:00:38.495293",
+  "model": "finbert-event-classifier (fine-tuned)",
+  "test_set": "holdout_500_new_statements",
+  "total": 500,
+  "correct": 480,
+  "accuracy": 0.96,
+  "accuracy_pct": 96.0,
+  "avg_confidence": 0.93,
+  "avg_time_ms": 40.4,
+  "per_class": {
+    "product_launch": {
+      "support": 50,
+      "correct": 47,
+      "recall": 0.94
+    },
+    "earnings_surprise": {
+      "support": 50,
+      "correct": 50,
+      "recall": 1.0
+    },
+    "regulatory_action": {
+      "support": 50,
+      "correct": 41,
+      "recall": 0.82
+    },
+    "supply_disruption": {
+      "support": 50,
+      "correct": 50,
+      "recall": 1.0
+    },
+    "management_change": {
+      "support": 50,
+      "correct": 50,
+      "recall": 1.0
+    },
+    "merger_acquisition": {
+      "support": 50,
+      "correct": 50,
+      "recall": 1.0
+    },
+    "pricing_change": {
+      "support": 50,
+      "correct": 50,
+      "recall": 1.0
+    },
+    "tech_breakthrough": {
+      "support": 50,
+      "correct": 49,
+      "recall": 0.98
+    },
+    "partnership": {
+      "support": 50,
+      "correct": 50,
+      "recall": 1.0
+    },
+    "geopolitical": {
+      "support": 50,
+      "correct": 43,
+      "recall": 0.86
+    }
+  },
+  "errors": [
+    {
+      "text": "Honeywell International introduces quantum computing system with 65 trapped-ion qubits",
+      "expected": "product_launch",
+      "predicted": "tech_breakthrough",
+      "confidence": 0.6211,
+      "runner_up": "product_launch",
+      "runner_up_conf": 0.3492
+    },
+    {
+      "text": "Cloudflare Inc. debuts Workers AI allowing developers to run inference at network edge",
+      "expected": "product_launch",
+      "predicted": "regulatory_action",
+      "confidence": 0.3866,
+      "runner_up": "partnership",
+      "runner_up_conf": 0.2004
+    },
+    {
+      "text": "Rolls-Royce debuts small modular nuclear reactor design approved by UK regulatory authority",
+      "expected": "product_launch",
+      "predicted": "tech_breakthrough",
+      "confidence": 0.7162,
+      "runner_up": "product_launch",
+      "runner_up_conf": 0.1633
+    },
+    {
+      "text": "Mexican telecommunications regulator IFT orders America Movil to reduce interconnection rates by 30%",
+      "expected": "regulatory_action",
+      "predicted": "pricing_change",
+      "confidence": 0.9592,
+      "runner_up": "regulatory_action",
+      "runner_up_conf": 0.0173
+    },
+    {
+      "text": "U.S. Fish and Wildlife Service blocks Freeport-McMoRan copper mine expansion citing endangered speci",
+      "expected": "regulatory_action",
+      "predicted": "supply_disruption",
+      "confidence": 0.428,
+      "runner_up": "regulatory_action",
+      "runner_up_conf": 0.4185
+    },
+    {
+      "text": "Norwegian Financial Supervisory Authority orders DNB Bank to increase capital reserves by 15%",
+      "expected": "regulatory_action",
+      "predicted": "pricing_change",
+      "confidence": 0.6794,
+      "runner_up": "regulatory_action",
+      "runner_up_conf": 0.1528
+    },
+    {
+      "text": "Colombian telecommunications authority orders Claro to divest mobile spectrum holdings in three regi",
+      "expected": "regulatory_action",
+      "predicted": "merger_acquisition",
+      "confidence": 0.6704,
+      "runner_up": "regulatory_action",
+      "runner_up_conf": 0.2012
+    },
+    {
+      "text": "Greek energy regulator mandates Public Power Corporation to reduce electricity tariffs by 8% effecti",
+      "expected": "regulatory_action",
+      "predicted": "pricing_change",
+      "confidence": 0.5042,
+      "runner_up": "regulatory_action",
+      "runner_up_conf": 0.3731
+    },
+    {
+      "text": "Japanese Ministry of Economy orders Toshiba to strengthen corporate governance following accounting ",
+      "expected": "regulatory_action",
+      "predicted": "geopolitical",
+      "confidence": 0.64,
+      "runner_up": "regulatory_action",
+      "runner_up_conf": 0.1689
+    },
+    {
+      "text": "Egyptian Competition Authority blocks Emaar Misr acquisition of rival Palm Hills Developments",
+      "expected": "regulatory_action",
+      "predicted": "merger_acquisition",
+      "confidence": 0.5616,
+      "runner_up": "regulatory_action",
+      "runner_up_conf": 0.3442
+    },
+    {
+      "text": "U.S. Mine Safety and Health Administration shuts down Foresight Energy coal operations after safety ",
+      "expected": "regulatory_action",
+      "predicted": "supply_disruption",
+      "confidence": 0.9009,
+      "runner_up": "regulatory_action",
+      "runner_up_conf": 0.0676
+    },
+    {
+      "text": "Irish Competition and Consumer Protection Commission blocks Kerry Group acquisition of Ornua dairy c",
+      "expected": "regulatory_action",
+      "predicted": "merger_acquisition",
+      "confidence": 0.4792,
+      "runner_up": "regulatory_action",
+      "runner_up_conf": 0.4357
+    },
+    {
+      "text": "Kyoto University develops cultured meat production method reducing cost to $5 per kilogram",
+      "expected": "tech_breakthrough",
+      "predicted": "pricing_change",
+      "confidence": 0.4916,
+      "runner_up": "tech_breakthrough",
+      "runner_up_conf": 0.442
+    },
+    {
+      "text": "European Parliament votes to ban all Russian liquefied natural gas imports effective 2027",
+      "expected": "geopolitical",
+      "predicted": "regulatory_action",
+      "confidence": 0.5236,
+      "runner_up": "geopolitical",
+      "runner_up_conf": 0.434
+    },
+    {
+      "text": "Kurdish militant attacks damage Iraq-Turkey crude oil pipeline halting 450,000 barrels daily of expo",
+      "expected": "geopolitical",
+      "predicted": "supply_disruption",
+      "confidence": 0.6822,
+      "runner_up": "geopolitical",
+      "runner_up_conf": 0.2951
+    },
+    {
+      "text": "Russia and China announce joint development of alternative to SWIFT payment network",
+      "expected": "geopolitical",
+      "predicted": "partnership",
+      "confidence": 0.9317,
+      "runner_up": "tech_breakthrough",
+      "runner_up_conf": 0.0219
+    },
+    {
+      "text": "European Commission launches anti-subsidy investigation into Chinese battery manufacturers operating",
+      "expected": "geopolitical",
+      "predicted": "regulatory_action",
+      "confidence": 0.483,
+      "runner_up": "geopolitical",
+      "runner_up_conf": 0.4783
+    },
+    {
+      "text": "Nigeria and Chad border closure disrupts overland trade routes affecting West African commodity flow",
+      "expected": "geopolitical",
+      "predicted": "supply_disruption",
+      "confidence": 0.7879,
+      "runner_up": "geopolitical",
+      "runner_up_conf": 0.195
+    },
+    {
+      "text": "Taiwan Semiconductor Security Act expanded to restrict chip engineers from working in mainland China",
+      "expected": "geopolitical",
+      "predicted": "regulatory_action",
+      "confidence": 0.5212,
+      "runner_up": "geopolitical",
+      "runner_up_conf": 0.4058
+    },
+    {
+      "text": "US Senate passes bill requiring federal pension fund divestment from all Chinese military-linked com",
+      "expected": "geopolitical",
+      "predicted": "regulatory_action",
+      "confidence": 0.4628,
+      "runner_up": "geopolitical",
+      "runner_up_conf": 0.4317
+    }
+  ],
+  "generalization_gap": 0.032
+}

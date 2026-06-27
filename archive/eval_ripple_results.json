@@ -1,0 +1,705 @@
+{
+  "timestamp": "2026-03-03T13:59:20.558838",
+  "model": "llama3.2:3b",
+  "total_events": 15,
+  "aggregate": {
+    "events_tested": 15,
+    "events_successful": 14,
+    "total_known_entities": 40,
+    "total_entities_found": 28,
+    "total_entities_predicted": 38,
+    "overall_entity_recall": 0.7,
+    "overall_entity_recall_pct": 70.0,
+    "avg_event_recall": 0.727,
+    "avg_event_recall_pct": 72.7,
+    "overall_direction_accuracy": 0.714,
+    "overall_direction_accuracy_pct": 71.4,
+    "avg_direction_accuracy": 0.66,
+    "avg_direction_accuracy_pct": 66.0
+  },
+  "events": [
+    {
+      "id": "evt_001",
+      "success": true,
+      "source": "NVDA",
+      "event_type": "earnings_surprise",
+      "known_entities": [
+        "AMD",
+        "TSM",
+        "AVGO",
+        "ASML",
+        "INTC"
+      ],
+      "discovered_entities": [
+        "INTC",
+        "AMD",
+        "AVGO"
+      ],
+      "found_known": [
+        "AMD",
+        "AVGO",
+        "INTC"
+      ],
+      "missed": [
+        "TSM",
+        "ASML"
+      ],
+      "extra": [],
+      "entity_recall": 0.6,
+      "entity_precision": 1.0,
+      "direction_accuracy": 0.333,
+      "direction_details": [
+        {
+          "ticker": "AMD",
+          "expected": "positive",
+          "predicted": "negative",
+          "correct": false
+        },
+        {
+          "ticker": "AVGO",
+          "expected": "positive",
+          "predicted": "negative",
+          "correct": false
+        },
+        {
+          "ticker": "INTC",
+          "expected": "negative",
+          "predicted": "negative",
+          "correct": true
+        }
+      ],
+      "time_s": 24.1,
+      "timing": {
+        "parse_s": 10.58,
+        "discovery_s": 0.0001,
+        "reasoning_s": 13.49,
+        "filter_s": 0.0,
+        "total_s": 24.07
+      }
+    },
+    {
+      "id": "evt_002",
+      "success": true,
+      "source": "AAPL",
+      "event_type": "product_launch",
+      "known_entities": [
+        "INTC",
+        "TSM",
+        "QCOM",
+        "MSFT"
+      ],
+      "discovered_entities": [
+        "TSM",
+        "ARM",
+        "INTC",
+        "MSFT",
+        "QCOM",
+        "GOOGL"
+      ],
+      "found_known": [
+        "INTC",
+        "TSM",
+        "QCOM",
+        "MSFT"
+      ],
+      "missed": [],
+      "extra": [
+        "ARM",
+        "GOOGL"
+      ],
+      "entity_recall": 1.0,
+      "entity_precision": 0.667,
+      "direction_accuracy": 0.75,
+      "direction_details": [
+        {
+          "ticker": "INTC",
+          "expected": "negative",
+          "predicted": "negative",
+          "correct": true
+        },
+        {
+          "ticker": "TSM",
+          "expected": "positive",
+          "predicted": "negative",
+          "correct": false
+        },
+        {
+          "ticker": "QCOM",
+          "expected": "mixed",
+          "predicted": "negative",
+          "correct": true
+        },
+        {
+          "ticker": "MSFT",
+          "expected": "negative",
+          "predicted": "negative",
+          "correct": true
+        }
+      ],
+      "time_s": 30.7,
+      "timing": {
+        "parse_s": 4.35,
+        "discovery_s": 0.0001,
+        "reasoning_s": 26.36,
+        "filter_s": 0.0,
+        "total_s": 30.71
+      }
+    },
+    {
+      "id": "evt_003",
+      "success": true,
+      "source": "TSLA",
+      "event_type": "pricing_change",
+      "known_entities": [
+        "F",
+        "GM",
+        "RIVN",
+        "NIO"
+      ],
+      "discovered_entities": [
+        "F",
+        "GM",
+        "RIVN",
+        "NIO"
+      ],
+      "found_known": [
+        "F",
+        "GM",
+        "RIVN",
+        "NIO"
+      ],
+      "missed": [],
+      "extra": [],
+      "entity_recall": 1.0,
+      "entity_precision": 1.0,
+      "direction_accuracy": 1.0,
+      "direction_details": [
+        {
+          "ticker": "F",
+          "expected": "negative",
+          "predicted": "negative",
+          "correct": true
+        },
+        {
+          "ticker": "GM",
+          "expected": "negative",
+          "predicted": "negative",
+          "correct": true
+        },
+        {
+          "ticker": "RIVN",
+          "expected": "negative",
+          "predicted": "negative",
+          "correct": true
+        },
+        {
+          "ticker": "NIO",
+          "expected": "negative",
+          "predicted": "negative",
+          "correct": true
+        }
+      ],
+      "time_s": 23.1,
+      "timing": {
+        "parse_s": 4.43,
+        "discovery_s": 0.0001,
+        "reasoning_s": 18.69,
+        "filter_s": 0.0,
+        "total_s": 23.13
+      }
+    },
+    {
+      "id": "evt_004",
+      "success": true,
+      "source": "META",
+      "event_type": "pricing_change",
+      "known_entities": [
+        "SNAP",
+        "GOOGL",
+        "PINS"
+      ],
+      "discovered_entities": [
+        "GOOGL",
+        "SNAP",
+        "PINS",
+        "NFLX"
+      ],
+      "found_known": [
+        "SNAP",
+        "GOOGL",
+        "PINS"
+      ],
+      "missed": [],
+      "extra": [
+        "NFLX"
+      ],
+      "entity_recall": 1.0,
+      "entity_precision": 0.75,
+      "direction_accuracy": 1.0,
+      "direction_details": [
+        {
+          "ticker": "SNAP",
+          "expected": "negative",
+          "predicted": "negative",
+          "correct": true
+        },
+        {
+          "ticker": "GOOGL",
+          "expected": "mixed",
+          "predicted": "negative",
+          "correct": true
+        },
+        {
+          "ticker": "PINS",
+          "expected": "negative",
+          "predicted": "negative",
+          "correct": true
+        }
+      ],
+      "time_s": 22.8,
+      "timing": {
+        "parse_s": 4.12,
+        "discovery_s": 0.0005,
+        "reasoning_s": 18.7,
+        "filter_s": 0.0,
+        "total_s": 22.82
+      }
+    },
+    {
+      "id": "evt_005",
+      "success": false,
+      "error": "Source entity 'TSMC' not found in knowledge graph. Graph contains 47 companies."
+    },
+    {
+      "id": "evt_006",
+      "success": true,
+      "source": "LLY",
+      "event_type": "earnings_surprise",
+      "known_entities": [
+        "NVO",
+        "PFE"
+      ],
+      "discovered_entities": [
+        "NVO",
+        "PFE",
+        "ABBV"
+      ],
+      "found_known": [
+        "NVO",
+        "PFE"
+      ],
+      "missed": [],
+      "extra": [
+        "ABBV"
+      ],
+      "entity_recall": 1.0,
+      "entity_precision": 0.667,
+      "direction_accuracy": 1.0,
+      "direction_details": [
+        {
+          "ticker": "NVO",
+          "expected": "negative",
+          "predicted": "negative",
+          "correct": true
+        },
+        {
+          "ticker": "PFE",
+          "expected": "negative",
+          "predicted": "negative",
+          "correct": true
+        }
+      ],
+      "time_s": 20.0,
+      "timing": {
+        "parse_s": 3.17,
+        "discovery_s": 0.0001,
+        "reasoning_s": 16.82,
+        "filter_s": 0.0002,
+        "total_s": 19.98
+      }
+    },
+    {
+      "id": "evt_007",
+      "success": true,
+      "source": "AMZN",
+      "event_type": "pricing_change",
+      "known_entities": [
+        "MSFT",
+        "GOOGL",
+        "ORCL",
+        "SNOW"
+      ],
+      "discovered_entities": [
+        "TGT",
+        "WMT",
+        "GOOGL"
+      ],
+      "found_known": [
+        "GOOGL"
+      ],
+      "missed": [
+        "MSFT",
+        "ORCL",
+        "SNOW"
+      ],
+      "extra": [
+        "TGT",
+        "WMT"
+      ],
+      "entity_recall": 0.25,
+      "entity_precision": 0.333,
+      "direction_accuracy": 1.0,
+      "direction_details": [
+        {
+          "ticker": "GOOGL",
+          "expected": "negative",
+          "predicted": "negative",
+          "correct": true
+        }
+      ],
+      "time_s": 18.4,
+      "timing": {
+        "parse_s": 4.23,
+        "discovery_s": 0.0008,
+        "reasoning_s": 14.18,
+        "filter_s": 0.0,
+        "total_s": 18.41
+      }
+    },
+    {
+      "id": "evt_008",
+      "success": true,
+      "source": "GOOGL",
+      "event_type": "unknown",
+      "known_entities": [
+        "MSFT",
+        "META",
+        "AAPL"
+      ],
+      "discovered_entities": [],
+      "found_known": [],
+      "missed": [
+        "MSFT",
+        "META",
+        "AAPL"
+      ],
+      "extra": [],
+      "entity_recall": 0.0,
+      "entity_precision": 0,
+      "direction_accuracy": 0,
+      "direction_details": [],
+      "time_s": 4.5,
+      "timing": {}
+    },
+    {
+      "id": "evt_009",
+      "success": true,
+      "source": "JPM",
+      "event_type": "earnings_surprise",
+      "known_entities": [
+        "GS",
+        "MS"
+      ],
+      "discovered_entities": [
+        "MS",
+        "GS"
+      ],
+      "found_known": [
+        "GS",
+        "MS"
+      ],
+      "missed": [],
+      "extra": [],
+      "entity_recall": 1.0,
+      "entity_precision": 1.0,
+      "direction_accuracy": 0.0,
+      "direction_details": [
+        {
+          "ticker": "GS",
+          "expected": "positive",
+          "predicted": "negative",
+          "correct": false
+        },
+        {
+          "ticker": "MS",
+          "expected": "positive",
+          "predicted": "negative",
+          "correct": false
+        }
+      ],
+      "time_s": 12.5,
+      "timing": {
+        "parse_s": 3.21,
+        "discovery_s": 0.0001,
+        "reasoning_s": 9.34,
+        "filter_s": 0.0,
+        "total_s": 12.55
+      }
+    },
+    {
+      "id": "evt_010",
+      "success": true,
+      "source": "NFLX",
+      "event_type": "pricing_change",
+      "known_entities": [
+        "DIS",
+        "META"
+      ],
+      "discovered_entities": [
+        "DIS"
+      ],
+      "found_known": [
+        "DIS"
+      ],
+      "missed": [
+        "META"
+      ],
+      "extra": [],
+      "entity_recall": 0.5,
+      "entity_precision": 1.0,
+      "direction_accuracy": 1.0,
+      "direction_details": [
+        {
+          "ticker": "DIS",
+          "expected": "negative",
+          "predicted": "negative",
+          "correct": true
+        }
+      ],
+      "time_s": 8.8,
+      "timing": {
+        "parse_s": 3.94,
+        "discovery_s": 0.0002,
+        "reasoning_s": 4.86,
+        "filter_s": 0.0,
+        "total_s": 8.79
+      }
+    },
+    {
+      "id": "evt_011",
+      "success": true,
+      "source": "CRWD",
+      "event_type": "supply_disruption",
+      "known_entities": [
+        "PANW",
+        "MSFT"
+      ],
+      "discovered_entities": [
+        "PANW"
+      ],
+      "found_known": [
+        "PANW"
+      ],
+      "missed": [
+        "MSFT"
+      ],
+      "extra": [],
+      "entity_recall": 0.5,
+      "entity_precision": 1.0,
+      "direction_accuracy": 0.0,
+      "direction_details": [
+        {
+          "ticker": "PANW",
+          "expected": "positive",
+          "predicted": "negative",
+          "correct": false
+        }
+      ],
+      "time_s": 9.2,
+      "timing": {
+        "parse_s": 4.23,
+        "discovery_s": 0.0,
+        "reasoning_s": 4.95,
+        "filter_s": 0.0,
+        "total_s": 9.18
+      }
+    },
+    {
+      "id": "evt_012",
+      "success": true,
+      "source": "V",
+      "event_type": "demand_increase",
+      "known_entities": [
+        "MA"
+      ],
+      "discovered_entities": [
+        "MA"
+      ],
+      "found_known": [
+        "MA"
+      ],
+      "missed": [],
+      "extra": [],
+      "entity_recall": 1.0,
+      "entity_precision": 1.0,
+      "direction_accuracy": 0.0,
+      "direction_details": [
+        {
+          "ticker": "MA",
+          "expected": "positive",
+          "predicted": "negative",
+          "correct": false
+        }
+      ],
+      "time_s": 9.3,
+      "timing": {
+        "parse_s": 4.4,
+        "discovery_s": 0.0,
+        "reasoning_s": 4.88,
+        "filter_s": 0.0,
+        "total_s": 9.27
+      }
+    },
+    {
+      "id": "evt_013",
+      "success": true,
+      "source": "XOM",
+      "event_type": "merger_acquisition",
+      "known_entities": [
+        "CVX",
+        "OXY"
+      ],
+      "discovered_entities": [
+        "CVX",
+        "OXY",
+        "TSLA"
+      ],
+      "found_known": [
+        "CVX",
+        "OXY"
+      ],
+      "missed": [],
+      "extra": [
+        "TSLA"
+      ],
+      "entity_recall": 1.0,
+      "entity_precision": 0.667,
+      "direction_accuracy": 0.5,
+      "direction_details": [
+        {
+          "ticker": "CVX",
+          "expected": "mixed",
+          "predicted": "negative",
+          "correct": true
+        },
+        {
+          "ticker": "OXY",
+          "expected": "positive",
+          "predicted": "negative",
+          "correct": false
+        }
+      ],
+      "time_s": 18.1,
+      "timing": {
+        "parse_s": 4.71,
+        "discovery_s": 0.0002,
+        "reasoning_s": 13.35,
+        "filter_s": 0.0,
+        "total_s": 18.06
+      }
+    },
+    {
+      "id": "evt_014",
+      "success": true,
+      "source": "MSFT",
+      "event_type": "partnership",
+      "known_entities": [
+        "GOOGL",
+        "CRM",
+        "NVDA"
+      ],
+      "discovered_entities": [
+        "GOOGL",
+        "AMZN",
+        "CRM",
+        "ORCL",
+        "SNOW"
+      ],
+      "found_known": [
+        "GOOGL",
+        "CRM"
+      ],
+      "missed": [
+        "NVDA"
+      ],
+      "extra": [
+        "AMZN",
+        "ORCL",
+        "SNOW"
+      ],
+      "entity_recall": 0.667,
+      "entity_precision": 0.4,
+      "direction_accuracy": 1.0,
+      "direction_details": [
+        {
+          "ticker": "GOOGL",
+          "expected": "negative",
+          "predicted": "negative",
+          "correct": true
+        },
+        {
+          "ticker": "CRM",
+          "expected": "negative",
+          "predicted": "mixed",
+          "correct": true
+        }
+      ],
+      "time_s": 31.5,
+      "timing": {
+        "parse_s": 4.53,
+        "discovery_s": 0.0001,
+        "reasoning_s": 26.93,
+        "filter_s": 0.0,
+        "total_s": 31.46
+      }
+    },
+    {
+      "id": "evt_015",
+      "success": true,
+      "source": "WMT",
+      "event_type": "pricing_change",
+      "known_entities": [
+        "TGT",
+        "COST",
+        "AMZN"
+      ],
+      "discovered_entities": [
+        "COST",
+        "TGT"
+      ],
+      "found_known": [
+        "TGT",
+        "COST"
+      ],
+      "missed": [
+        "AMZN"
+      ],
+      "extra": [],
+      "entity_recall": 0.667,
+      "entity_precision": 1.0,
+      "direction_accuracy": 1.0,
+      "direction_details": [
+        {
+          "ticker": "TGT",
+          "expected": "negative",
+          "predicted": "negative",
+          "correct": true
+        },
+        {
+          "ticker": "COST",
+          "expected": "mixed",
+          "predicted": "negative",
+          "correct": true
+        }
+      ],
+      "time_s": 17.0,
+      "timing": {
+        "parse_s": 4.92,
+        "discovery_s": 0.0002,
+        "reasoning_s": 12.05,
+        "filter_s": 0.0,
+        "total_s": 16.97
+      }
+    }
+  ]
+}

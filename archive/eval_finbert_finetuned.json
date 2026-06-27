@@ -1,0 +1,3066 @@
+{
+  "timestamp": "2026-03-03T21:40:43.012090",
+  "model": "finbert-event-classifier (fine-tuned)",
+  "base_model": "ProsusAI/finbert",
+  "dataset": "formal_financial_500",
+  "total": 500,
+  "correct": 496,
+  "accuracy": 0.992,
+  "accuracy_pct": 99.2,
+  "avg_confidence": 0.947,
+  "avg_time_ms": 46.9,
+  "per_class": {
+    "product_launch": {
+      "support": 50,
+      "correct": 50,
+      "recall": 1.0
+    },
+    "earnings_surprise": {
+      "support": 50,
+      "correct": 50,
+      "recall": 1.0
+    },
+    "regulatory_action": {
+      "support": 50,
+      "correct": 49,
+      "recall": 0.98
+    },
+    "supply_disruption": {
+      "support": 50,
+      "correct": 49,
+      "recall": 0.98
+    },
+    "management_change": {
+      "support": 50,
+      "correct": 50,
+      "recall": 1.0
+    },
+    "merger_acquisition": {
+      "support": 50,
+      "correct": 50,
+      "recall": 1.0
+    },
+    "pricing_change": {
+      "support": 50,
+      "correct": 50,
+      "recall": 1.0
+    },
+    "tech_breakthrough": {
+      "support": 50,
+      "correct": 49,
+      "recall": 0.98
+    },
+    "partnership": {
+      "support": 50,
+      "correct": 50,
+      "recall": 1.0
+    },
+    "geopolitical": {
+      "support": 50,
+      "correct": 49,
+      "recall": 0.98
+    }
+  },
+  "predictions": [
+    {
+      "text": "Apple Inc. unveils the iPhone 16 Pro with A18 chip and advanced AI capabilities ",
+      "expected": "product_launch",
+      "predicted": "product_launch",
+      "confidence": 0.9592
+    },
+    {
+      "text": "Samsung Electronics launches Galaxy S25 Ultra featuring Qualcomm Snapdragon 8 Ge",
+      "expected": "product_launch",
+      "predicted": "product_launch",
+      "confidence": 0.9802
+    },
+    {
+      "text": "NVIDIA introduces the GeForce RTX 5090 graphics card with next-generation ray tr",
+      "expected": "product_launch",
+      "predicted": "product_launch",
+      "confidence": 0.9831
+    },
+    {
+      "text": "Tesla officially debuts the Model Q compact electric vehicle with a starting pri",
+      "expected": "product_launch",
+      "predicted": "product_launch",
+      "confidence": 0.938
+    },
+    {
+      "text": "Microsoft releases Windows 12 with deep Copilot AI integration across all system",
+      "expected": "product_launch",
+      "predicted": "product_launch",
+      "confidence": 0.9222
+    },
+    {
+      "text": "Amazon unveils Alexa Ultra, a new AI-powered home assistant with generative AI c",
+      "expected": "product_launch",
+      "predicted": "product_launch",
+      "confidence": 0.974
+    },
+    {
+      "text": "Google launches Pixel 10 smartphone with custom Tensor G5 chip and on-device AI ",
+      "expected": "product_launch",
+      "predicted": "product_launch",
+      "confidence": 0.9834
+    },
+    {
+      "text": "AMD announces Ryzen 9000 series desktop processors built on 3nm architecture",
+      "expected": "product_launch",
+      "predicted": "product_launch",
+      "confidence": 0.9817
+    },
+    {
+      "text": "Sony Interactive Entertainment reveals PlayStation 6 console with cloud-native g",
+      "expected": "product_launch",
+      "predicted": "product_launch",
+      "confidence": 0.9629
+    },
+    {
+      "text": "Boeing delivers first 777X wide-body aircraft to launch customer Emirates Airlin",
+      "expected": "product_launch",
+      "predicted": "product_launch",
+      "confidence": 0.9626
+    },
+    {
+      "text": "Pfizer launches new RSV vaccine for adults over 60 following FDA approval last q",
+      "expected": "product_launch",
+      "predicted": "product_launch",
+      "confidence": 0.9455
+    },
+    {
+      "text": "Meta Platforms introduces Quest 4 mixed reality headset with improved pass-throu",
+      "expected": "product_launch",
+      "predicted": "product_launch",
+      "confidence": 0.9733
+    },
+    {
+      "text": "Intel unveils Arrow Lake server processors targeting data center AI workloads",
+      "expected": "product_launch",
+      "predicted": "product_launch",
+      "confidence": 0.9337
+    },
+    {
+      "text": "Rivian begins deliveries of R2 midsize electric SUV from Normal, Illinois factor",
+      "expected": "product_launch",
+      "predicted": "product_launch",
+      "confidence": 0.9473
+    },
+    {
+      "text": "Broadcom releases Tomahawk 6 ethernet switch chip for AI data center networking",
+      "expected": "product_launch",
+      "predicted": "product_launch",
+      "confidence": 0.9817
+    },
+    {
+      "text": "Adobe launches Firefly 3.0 generative AI suite integrated across Creative Cloud ",
+      "expected": "product_launch",
+      "predicted": "product_launch",
+      "confidence": 0.9626
+    },
+    {
+      "text": "Johnson & Johnson introduces new surgical robot platform for minimally invasive ",
+      "expected": "product_launch",
+      "predicted": "product_launch",
+      "confidence": 0.908
+    },
+    {
+      "text": "Qualcomm announces Snapdragon X Elite processor for Windows laptop computers",
+      "expected": "product_launch",
+      "predicted": "product_launch",
+      "confidence": 0.9837
+    },
+    {
+      "text": "Netflix launches live sports streaming tier with exclusive NFL Sunday Ticket rig",
+      "expected": "product_launch",
+      "predicted": "product_launch",
+      "confidence": 0.9248
+    },
+    {
+      "text": "Moderna unveils next-generation mRNA cancer vaccine entering Phase 3 clinical tr",
+      "expected": "product_launch",
+      "predicted": "product_launch",
+      "confidence": 0.8147
+    },
+    {
+      "text": "SpaceX introduces Starlink V3 satellite internet service with 500 Mbps consumer ",
+      "expected": "product_launch",
+      "predicted": "product_launch",
+      "confidence": 0.9751
+    },
+    {
+      "text": "Cisco Systems launches new AI-optimized networking switches for enterprise data ",
+      "expected": "product_launch",
+      "predicted": "product_launch",
+      "confidence": 0.9807
+    },
+    {
+      "text": "Toyota Motor Corporation debuts the next-generation Camry with hybrid-only power",
+      "expected": "product_launch",
+      "predicted": "product_launch",
+      "confidence": 0.9477
+    },
+    {
+      "text": "Salesforce releases Einstein GPT 2.0 with autonomous AI agents for enterprise CR",
+      "expected": "product_launch",
+      "predicted": "product_launch",
+      "confidence": 0.981
+    },
+    {
+      "text": "ARM Holdings introduces Cortex-X6 CPU core design for next-generation mobile chi",
+      "expected": "product_launch",
+      "predicted": "product_launch",
+      "confidence": 0.9715
+    },
+    {
+      "text": "Eli Lilly begins commercial launch of new oral GLP-1 weight loss medication orfo",
+      "expected": "product_launch",
+      "predicted": "product_launch",
+      "confidence": 0.9388
+    },
+    {
+      "text": "Walt Disney Company opens new Avengers-themed attraction at Disneyland Resort",
+      "expected": "product_launch",
+      "predicted": "product_launch",
+      "confidence": 0.9328
+    },
+    {
+      "text": "Oracle launches Autonomous Database 2.0 with AI-driven query optimization",
+      "expected": "product_launch",
+      "predicted": "product_launch",
+      "confidence": 0.9799
+    },
+    {
+      "text": "Volkswagen Group introduces ID.2 affordable electric vehicle for European market",
+      "expected": "product_launch",
+      "predicted": "product_launch",
+      "confidence": 0.968
+    },
+    {
+      "text": "CrowdStrike releases Falcon Next-Gen SIEM platform for unified security operatio",
+      "expected": "product_launch",
+      "predicted": "product_launch",
+      "confidence": 0.9752
+    },
+    {
+      "text": "General Motors begins production of Chevrolet Equinox EV at Spring Hill manufact",
+      "expected": "product_launch",
+      "predicted": "product_launch",
+      "confidence": 0.9322
+    },
+    {
+      "text": "Palantir Technologies launches AIP 2.0 enterprise AI platform with enhanced onto",
+      "expected": "product_launch",
+      "predicted": "product_launch",
+      "confidence": 0.9501
+    },
+    {
+      "text": "ASML ships first High-NA EUV lithography system to Intel for sub-2nm chip produc",
+      "expected": "product_launch",
+      "predicted": "product_launch",
+      "confidence": 0.9265
+    },
+    {
+      "text": "Uber Technologies launches autonomous ride-hailing service in Phoenix metropolit",
+      "expected": "product_launch",
+      "predicted": "product_launch",
+      "confidence": 0.9551
+    },
+    {
+      "text": "AbbVie introduces new immunology drug Skyrizi for ulcerative colitis treatment",
+      "expected": "product_launch",
+      "predicted": "product_launch",
+      "confidence": 0.9223
+    },
+    {
+      "text": "Snowflake releases Cortex AI, enabling LLM inference directly within the data cl",
+      "expected": "product_launch",
+      "predicted": "product_launch",
+      "confidence": 0.8946
+    },
+    {
+      "text": "Ford Motor Company begins deliveries of all-electric Explorer SUV in North Ameri",
+      "expected": "product_launch",
+      "predicted": "product_launch",
+      "confidence": 0.9509
+    },
+    {
+      "text": "Palo Alto Networks launches Cortex XSIAM 3.0 AI-driven security operations platf",
+      "expected": "product_launch",
+      "predicted": "product_launch",
+      "confidence": 0.9777
+    },
+    {
+      "text": "Alphabet subsidiary Waymo begins commercial robotaxi service in Los Angeles",
+      "expected": "product_launch",
+      "predicted": "product_launch",
+      "confidence": 0.749
+    },
+    {
+      "text": "TSMC begins volume production at its Arizona Fab 21 facility using 4nm process t",
+      "expected": "product_launch",
+      "predicted": "product_launch",
+      "confidence": 0.7659
+    },
+    {
+      "text": "Novo Nordisk launches next-generation obesity drug CagriSema with dual-receptor ",
+      "expected": "product_launch",
+      "predicted": "product_launch",
+      "confidence": 0.9527
+    },
+    {
+      "text": "Dell Technologies introduces PowerEdge XR series servers optimized for edge AI i",
+      "expected": "product_launch",
+      "predicted": "product_launch",
+      "confidence": 0.9785
+    },
+    {
+      "text": "Lockheed Martin delivers first F-35 Block 4 fighter jet with upgraded sensor cap",
+      "expected": "product_launch",
+      "predicted": "product_launch",
+      "confidence": 0.9013
+    },
+    {
+      "text": "Shopify releases Commerce Components, enabling enterprise headless commerce arch",
+      "expected": "product_launch",
+      "predicted": "product_launch",
+      "confidence": 0.8617
+    },
+    {
+      "text": "NIO Inc. launches ET9 flagship electric sedan with full solid-state battery tech",
+      "expected": "product_launch",
+      "predicted": "product_launch",
+      "confidence": 0.9789
+    },
+    {
+      "text": "Costco Wholesale introduces Kirkland Signature premium organic product line expa",
+      "expected": "product_launch",
+      "predicted": "product_launch",
+      "confidence": 0.8635
+    },
+    {
+      "text": "Mastercard launches AI-powered fraud detection system for real-time transaction ",
+      "expected": "product_launch",
+      "predicted": "product_launch",
+      "confidence": 0.9656
+    },
+    {
+      "text": "BYD Company unveils Blade Battery 2.0 with 800-mile range for premium electric v",
+      "expected": "product_launch",
+      "predicted": "product_launch",
+      "confidence": 0.9514
+    },
+    {
+      "text": "ServiceNow releases Vancouver platform update with generative AI workflow automa",
+      "expected": "product_launch",
+      "predicted": "product_launch",
+      "confidence": 0.9423
+    },
+    {
+      "text": "Caterpillar introduces autonomous mining truck fleet system for open-pit operati",
+      "expected": "product_launch",
+      "predicted": "product_launch",
+      "confidence": 0.9328
+    },
+    {
+      "text": "NVIDIA Corporation reports fiscal Q4 revenue of $22.1 billion, exceeding analyst",
+      "expected": "earnings_surprise",
+      "predicted": "earnings_surprise",
+      "confidence": 0.9879
+    },
+    {
+      "text": "Apple Inc. posts quarterly revenue of $119.6 billion, surpassing Wall Street est",
+      "expected": "earnings_surprise",
+      "predicted": "earnings_surprise",
+      "confidence": 0.9851
+    },
+    {
+      "text": "Microsoft reports Azure cloud revenue growth of 38%, beating analyst expectation",
+      "expected": "earnings_surprise",
+      "predicted": "earnings_surprise",
+      "confidence": 0.9866
+    },
+    {
+      "text": "JPMorgan Chase delivers record Q4 net income of $12.1 billion, 15% above consens",
+      "expected": "earnings_surprise",
+      "predicted": "earnings_surprise",
+      "confidence": 0.9867
+    },
+    {
+      "text": "Tesla reports Q3 automotive margins of 18.7%, significantly below analyst expect",
+      "expected": "earnings_surprise",
+      "predicted": "earnings_surprise",
+      "confidence": 0.9795
+    },
+    {
+      "text": "Amazon Web Services revenue grows 19% year-over-year to $24.2 billion, topping e",
+      "expected": "earnings_surprise",
+      "predicted": "earnings_surprise",
+      "confidence": 0.9722
+    },
+    {
+      "text": "Meta Platforms reports Q4 advertising revenue of $38.7 billion, 8% above Street ",
+      "expected": "earnings_surprise",
+      "predicted": "earnings_surprise",
+      "confidence": 0.9718
+    },
+    {
+      "text": "Alphabet reports Google Cloud revenue of $9.2 billion, beating estimates of $8.6",
+      "expected": "earnings_surprise",
+      "predicted": "earnings_surprise",
+      "confidence": 0.9866
+    },
+    {
+      "text": "Netflix adds 13.1 million subscribers in Q4, far exceeding analyst estimates of ",
+      "expected": "earnings_surprise",
+      "predicted": "earnings_surprise",
+      "confidence": 0.9722
+    },
+    {
+      "text": "Intel Corporation reports Q4 data center revenue decline of 32%, worse than expe",
+      "expected": "earnings_surprise",
+      "predicted": "earnings_surprise",
+      "confidence": 0.9679
+    },
+    {
+      "text": "Goldman Sachs posts investment banking revenue of $2.1 billion, 50% above prior ",
+      "expected": "earnings_surprise",
+      "predicted": "earnings_surprise",
+      "confidence": 0.9851
+    },
+    {
+      "text": "AMD reports data center GPU revenue of $3.5 billion, beating consensus estimates",
+      "expected": "earnings_surprise",
+      "predicted": "earnings_surprise",
+      "confidence": 0.9893
+    },
+    {
+      "text": "Walmart raises full-year guidance after reporting comparable store sales growth ",
+      "expected": "earnings_surprise",
+      "predicted": "earnings_surprise",
+      "confidence": 0.9826
+    },
+    {
+      "text": "Pfizer reports Q3 revenue of $13.2 billion, missing analyst estimates of $14.1 b",
+      "expected": "earnings_surprise",
+      "predicted": "earnings_surprise",
+      "confidence": 0.9869
+    },
+    {
+      "text": "Visa Inc. reports cross-border transaction volume growth of 18%, exceeding estim",
+      "expected": "earnings_surprise",
+      "predicted": "earnings_surprise",
+      "confidence": 0.9849
+    },
+    {
+      "text": "Eli Lilly reports Mounjaro revenue of $3.1 billion, crushing consensus estimates",
+      "expected": "earnings_surprise",
+      "predicted": "earnings_surprise",
+      "confidence": 0.9849
+    },
+    {
+      "text": "Boeing reports wider-than-expected Q4 loss of $1.2 billion amid continued 737 MA",
+      "expected": "earnings_surprise",
+      "predicted": "earnings_surprise",
+      "confidence": 0.9334
+    },
+    {
+      "text": "Costco reports comparable sales growth of 8.1%, significantly above analyst expe",
+      "expected": "earnings_surprise",
+      "predicted": "earnings_surprise",
+      "confidence": 0.9843
+    },
+    {
+      "text": "Broadcom reports AI-related revenue of $3.7 billion, more than doubling year-ove",
+      "expected": "earnings_surprise",
+      "predicted": "earnings_surprise",
+      "confidence": 0.971
+    },
+    {
+      "text": "Morgan Stanley wealth management revenue reaches record $6.6 billion, beating es",
+      "expected": "earnings_surprise",
+      "predicted": "earnings_surprise",
+      "confidence": 0.9734
+    },
+    {
+      "text": "Salesforce reports operating margin expansion to 33.4%, exceeding consensus of 3",
+      "expected": "earnings_surprise",
+      "predicted": "earnings_surprise",
+      "confidence": 0.9713
+    },
+    {
+      "text": "UnitedHealth Group lowers full-year earnings guidance citing higher-than-expecte",
+      "expected": "earnings_surprise",
+      "predicted": "earnings_surprise",
+      "confidence": 0.9006
+    },
+    {
+      "text": "Chevron reports upstream earnings of $6.1 billion, below analyst estimates of $6",
+      "expected": "earnings_surprise",
+      "predicted": "earnings_surprise",
+      "confidence": 0.978
+    },
+    {
+      "text": "Oracle cloud infrastructure revenue grows 52% year-over-year, significantly beat",
+      "expected": "earnings_surprise",
+      "predicted": "earnings_surprise",
+      "confidence": 0.9704
+    },
+    {
+      "text": "Novo Nordisk reports Wegovy sales of $4.2 billion, 12% below analyst consensus o",
+      "expected": "earnings_surprise",
+      "predicted": "earnings_surprise",
+      "confidence": 0.9839
+    },
+    {
+      "text": "Snap Inc. reports Q4 revenue of $1.56 billion, beating estimates but daily activ",
+      "expected": "earnings_surprise",
+      "predicted": "earnings_surprise",
+      "confidence": 0.9848
+    },
+    {
+      "text": "Target Corporation reports comparable sales decline of 3.1%, worse than expected",
+      "expected": "earnings_surprise",
+      "predicted": "earnings_surprise",
+      "confidence": 0.9781
+    },
+    {
+      "text": "Qualcomm reports automotive chip revenue growth of 87%, far exceeding analyst mo",
+      "expected": "earnings_surprise",
+      "predicted": "earnings_surprise",
+      "confidence": 0.9742
+    },
+    {
+      "text": "ExxonMobil reports Q4 earnings per share of $2.48, beating consensus of $2.21 by",
+      "expected": "earnings_surprise",
+      "predicted": "earnings_surprise",
+      "confidence": 0.9872
+    },
+    {
+      "text": "CrowdStrike reports annual recurring revenue of $3.44 billion, topping estimates",
+      "expected": "earnings_surprise",
+      "predicted": "earnings_surprise",
+      "confidence": 0.9852
+    },
+    {
+      "text": "Palantir Technologies reports Q4 commercial revenue growth of 70%, crushing esti",
+      "expected": "earnings_surprise",
+      "predicted": "earnings_surprise",
+      "confidence": 0.9759
+    },
+    {
+      "text": "Ford Motor Company reports Q4 adjusted EBIT of $1.8 billion, missing consensus o",
+      "expected": "earnings_surprise",
+      "predicted": "earnings_surprise",
+      "confidence": 0.9818
+    },
+    {
+      "text": "Snowflake reports product revenue growth deceleration to 28%, below consensus of",
+      "expected": "earnings_surprise",
+      "predicted": "earnings_surprise",
+      "confidence": 0.9787
+    },
+    {
+      "text": "AbbVie reports Skyrizi and Rinvoq combined sales of $4.1 billion, beating estima",
+      "expected": "earnings_surprise",
+      "predicted": "earnings_surprise",
+      "confidence": 0.9829
+    },
+    {
+      "text": "Pinterest reports global ARPU of $2.30, exceeding analyst estimates of $2.08 by ",
+      "expected": "earnings_surprise",
+      "predicted": "earnings_surprise",
+      "confidence": 0.9772
+    },
+    {
+      "text": "Lockheed Martin reports backlog growth to $165 billion, above consensus estimate",
+      "expected": "earnings_surprise",
+      "predicted": "earnings_surprise",
+      "confidence": 0.9781
+    },
+    {
+      "text": "Uber Technologies reports Q4 gross bookings of $37.6 billion, beating estimates ",
+      "expected": "earnings_surprise",
+      "predicted": "earnings_surprise",
+      "confidence": 0.9873
+    },
+    {
+      "text": "Rivian reports Q4 vehicle deliveries of 14,183, slightly below consensus of 14,5",
+      "expected": "earnings_surprise",
+      "predicted": "earnings_surprise",
+      "confidence": 0.9809
+    },
+    {
+      "text": "Cisco Systems reports product orders growth of 30%, significantly above analyst ",
+      "expected": "earnings_surprise",
+      "predicted": "earnings_surprise",
+      "confidence": 0.9851
+    },
+    {
+      "text": "Johnson & Johnson MedTech segment reports revenue of $8.3 billion, beating estim",
+      "expected": "earnings_surprise",
+      "predicted": "earnings_surprise",
+      "confidence": 0.9858
+    },
+    {
+      "text": "Dell Technologies reports server and networking revenue of $7.6 billion, beating",
+      "expected": "earnings_surprise",
+      "predicted": "earnings_surprise",
+      "confidence": 0.9853
+    },
+    {
+      "text": "General Motors reports Q4 adjusted earnings per share of $1.92, beating consensu",
+      "expected": "earnings_surprise",
+      "predicted": "earnings_surprise",
+      "confidence": 0.9871
+    },
+    {
+      "text": "Shopify reports merchant solutions revenue growth of 29%, above consensus estima",
+      "expected": "earnings_surprise",
+      "predicted": "earnings_surprise",
+      "confidence": 0.9855
+    },
+    {
+      "text": "Occidental Petroleum reports Q4 free cash flow of $2.1 billion, exceeding estima",
+      "expected": "earnings_surprise",
+      "predicted": "earnings_surprise",
+      "confidence": 0.9876
+    },
+    {
+      "text": "ServiceNow reports subscription revenue of $2.7 billion, beating consensus by 3.",
+      "expected": "earnings_surprise",
+      "predicted": "earnings_surprise",
+      "confidence": 0.9829
+    },
+    {
+      "text": "Caterpillar reports Q4 profit per share of $5.28, beating analyst estimates of $",
+      "expected": "earnings_surprise",
+      "predicted": "earnings_surprise",
+      "confidence": 0.988
+    },
+    {
+      "text": "NIO reports Q4 vehicle deliveries of 50,045, missing consensus estimate of 53,00",
+      "expected": "earnings_surprise",
+      "predicted": "earnings_surprise",
+      "confidence": 0.9513
+    },
+    {
+      "text": "Albemarle Corporation reports lithium revenue decline of 55%, worse than expecte",
+      "expected": "earnings_surprise",
+      "predicted": "earnings_surprise",
+      "confidence": 0.9677
+    },
+    {
+      "text": "Palo Alto Networks reports next-gen security ARR of $3.8 billion, beating estima",
+      "expected": "earnings_surprise",
+      "predicted": "earnings_surprise",
+      "confidence": 0.9878
+    },
+    {
+      "text": "Mastercard reports cross-border volume growth of 17%, above analyst expectations",
+      "expected": "earnings_surprise",
+      "predicted": "earnings_surprise",
+      "confidence": 0.9867
+    },
+    {
+      "text": "European Commission imposes \u20ac13.4 billion antitrust fine on Alphabet for Google ",
+      "expected": "regulatory_action",
+      "predicted": "regulatory_action",
+      "confidence": 0.9768
+    },
+    {
+      "text": "U.S. Department of Justice files landmark antitrust lawsuit seeking to break up ",
+      "expected": "regulatory_action",
+      "predicted": "regulatory_action",
+      "confidence": 0.9671
+    },
+    {
+      "text": "Federal Trade Commission blocks Kroger-Albertsons $24.6 billion merger on antitr",
+      "expected": "regulatory_action",
+      "predicted": "regulatory_action",
+      "confidence": 0.9628
+    },
+    {
+      "text": "SEC charges Terraform Labs and founder Do Kwon with securities fraud related to ",
+      "expected": "regulatory_action",
+      "predicted": "regulatory_action",
+      "confidence": 0.9511
+    },
+    {
+      "text": "European Union enacts Digital Markets Act requiring Apple to allow third-party a",
+      "expected": "regulatory_action",
+      "predicted": "regulatory_action",
+      "confidence": 0.7645
+    },
+    {
+      "text": "FDA issues complete response letter rejecting Biogen's ALS drug application citi",
+      "expected": "regulatory_action",
+      "predicted": "regulatory_action",
+      "confidence": 0.9835
+    },
+    {
+      "text": "China's State Administration for Market Regulation fines Alibaba $2.8 billion fo",
+      "expected": "regulatory_action",
+      "predicted": "regulatory_action",
+      "confidence": 0.9804
+    },
+    {
+      "text": "U.S. Federal Reserve imposes $186 million fine on Goldman Sachs for unsafe consu",
+      "expected": "regulatory_action",
+      "predicted": "regulatory_action",
+      "confidence": 0.9689
+    },
+    {
+      "text": "European Commission opens formal investigation into Microsoft's bundling of Team",
+      "expected": "regulatory_action",
+      "predicted": "regulatory_action",
+      "confidence": 0.9688
+    },
+    {
+      "text": "CFPB issues new rule capping credit card late fees at $8, down from average of $",
+      "expected": "regulatory_action",
+      "predicted": "regulatory_action",
+      "confidence": 0.748
+    },
+    {
+      "text": "Japan's Fair Trade Commission orders Google to cease preferential treatment of o",
+      "expected": "regulatory_action",
+      "predicted": "regulatory_action",
+      "confidence": 0.9678
+    },
+    {
+      "text": "SEC finalizes new climate disclosure rules requiring public companies to report ",
+      "expected": "regulatory_action",
+      "predicted": "regulatory_action",
+      "confidence": 0.9722
+    },
+    {
+      "text": "UK Competition and Markets Authority blocks Microsoft's $69 billion acquisition ",
+      "expected": "regulatory_action",
+      "predicted": "regulatory_action",
+      "confidence": 0.969
+    },
+    {
+      "text": "U.S. Treasury Department designates Tornado Cash as sanctioned entity under mone",
+      "expected": "regulatory_action",
+      "predicted": "regulatory_action",
+      "confidence": 0.9697
+    },
+    {
+      "text": "Indian government imposes 28% goods and services tax on online gaming platforms ",
+      "expected": "regulatory_action",
+      "predicted": "regulatory_action",
+      "confidence": 0.9242
+    },
+    {
+      "text": "FAA grounds Boeing 737 MAX 9 fleet pending inspection of door plug bolts after A",
+      "expected": "regulatory_action",
+      "predicted": "regulatory_action",
+      "confidence": 0.8749
+    },
+    {
+      "text": "European Data Protection Board fines Meta \u20ac1.2 billion for illegal transfer of E",
+      "expected": "regulatory_action",
+      "predicted": "regulatory_action",
+      "confidence": 0.9561
+    },
+    {
+      "text": "FTC sues Amazon alleging illegal monopoly maintenance in online marketplace and ",
+      "expected": "regulatory_action",
+      "predicted": "regulatory_action",
+      "confidence": 0.9622
+    },
+    {
+      "text": "South Korea's financial regulator extends short-selling ban on KOSPI stocks thro",
+      "expected": "regulatory_action",
+      "predicted": "regulatory_action",
+      "confidence": 0.9371
+    },
+    {
+      "text": "U.S. Commerce Department adds SMIC and other Chinese chip firms to Entity List e",
+      "expected": "regulatory_action",
+      "predicted": "regulatory_action",
+      "confidence": 0.8658
+    },
+    {
+      "text": "Australian Competition and Consumer Commission sues Google over misleading data ",
+      "expected": "regulatory_action",
+      "predicted": "regulatory_action",
+      "confidence": 0.9842
+    },
+    {
+      "text": "FDA grants breakthrough therapy designation to Moderna's personalized cancer vac",
+      "expected": "regulatory_action",
+      "predicted": "regulatory_action",
+      "confidence": 0.9086
+    },
+    {
+      "text": "European Commission approves EU AI Act imposing strict regulations on high-risk ",
+      "expected": "regulatory_action",
+      "predicted": "regulatory_action",
+      "confidence": 0.7691
+    },
+    {
+      "text": "SEC charges Coinbase for operating as unregistered securities exchange, broker, ",
+      "expected": "regulatory_action",
+      "predicted": "regulatory_action",
+      "confidence": 0.9591
+    },
+    {
+      "text": "California Air Resources Board approves ban on new gasoline vehicle sales effect",
+      "expected": "regulatory_action",
+      "predicted": "regulatory_action",
+      "confidence": 0.9609
+    },
+    {
+      "text": "Bank of England imposes \u00a387 million fine on Citigroup for failures in trading su",
+      "expected": "regulatory_action",
+      "predicted": "regulatory_action",
+      "confidence": 0.9756
+    },
+    {
+      "text": "U.S. EPA finalizes stricter emissions standards requiring 56% EV share of new ca",
+      "expected": "regulatory_action",
+      "predicted": "regulatory_action",
+      "confidence": 0.9001
+    },
+    {
+      "text": "Federal Reserve announces new capital requirements increasing big bank capital b",
+      "expected": "regulatory_action",
+      "predicted": "pricing_change",
+      "confidence": 0.8662
+    },
+    {
+      "text": "Brazil's antitrust authority CADE fines Apple $19 million for not including char",
+      "expected": "regulatory_action",
+      "predicted": "regulatory_action",
+      "confidence": 0.9808
+    },
+    {
+      "text": "Singapore Monetary Authority revokes Three Arrows Capital license for providing ",
+      "expected": "regulatory_action",
+      "predicted": "regulatory_action",
+      "confidence": 0.9843
+    },
+    {
+      "text": "EU Court of Justice upholds \u20ac4.34 billion fine against Google for Android antitr",
+      "expected": "regulatory_action",
+      "predicted": "regulatory_action",
+      "confidence": 0.9787
+    },
+    {
+      "text": "U.S. Congress passes bipartisan bill requiring ByteDance to divest TikTok within",
+      "expected": "regulatory_action",
+      "predicted": "regulatory_action",
+      "confidence": 0.9699
+    },
+    {
+      "text": "Federal Aviation Administration orders United Airlines to submit safety improvem",
+      "expected": "regulatory_action",
+      "predicted": "regulatory_action",
+      "confidence": 0.9358
+    },
+    {
+      "text": "SEC adopts final rules requiring cryptocurrency platforms to register as nationa",
+      "expected": "regulatory_action",
+      "predicted": "regulatory_action",
+      "confidence": 0.9697
+    },
+    {
+      "text": "China's cyberspace administration launches security review of Didi Chuxing follo",
+      "expected": "regulatory_action",
+      "predicted": "regulatory_action",
+      "confidence": 0.9044
+    },
+    {
+      "text": "European Commission mandates USB-C as universal charging standard for all electr",
+      "expected": "regulatory_action",
+      "predicted": "regulatory_action",
+      "confidence": 0.9088
+    },
+    {
+      "text": "FINRA fines Robinhood $70 million for systemic supervisory failures and harm to ",
+      "expected": "regulatory_action",
+      "predicted": "regulatory_action",
+      "confidence": 0.9772
+    },
+    {
+      "text": "U.S. Department of Labor finalizes new overtime rule raising salary threshold to",
+      "expected": "regulatory_action",
+      "predicted": "regulatory_action",
+      "confidence": 0.9507
+    },
+    {
+      "text": "Australian government introduces mandatory code of conduct requiring Google and ",
+      "expected": "regulatory_action",
+      "predicted": "regulatory_action",
+      "confidence": 0.9427
+    },
+    {
+      "text": "FDA rejects Illumina's acquisition of cancer test maker Grail on antitrust groun",
+      "expected": "regulatory_action",
+      "predicted": "regulatory_action",
+      "confidence": 0.937
+    },
+    {
+      "text": "Swiss financial regulator FINMA opens enforcement proceedings against Credit Sui",
+      "expected": "regulatory_action",
+      "predicted": "regulatory_action",
+      "confidence": 0.9648
+    },
+    {
+      "text": "South African Competition Commission blocks Walmart's planned expansion of Massm",
+      "expected": "regulatory_action",
+      "predicted": "regulatory_action",
+      "confidence": 0.9466
+    },
+    {
+      "text": "UK Ofcom fines BT Group \u00a317.5 million for overcharging business broadband custom",
+      "expected": "regulatory_action",
+      "predicted": "regulatory_action",
+      "confidence": 0.9737
+    },
+    {
+      "text": "European Medicines Agency recommends restricting use of Johnson & Johnson COVID ",
+      "expected": "regulatory_action",
+      "predicted": "regulatory_action",
+      "confidence": 0.8422
+    },
+    {
+      "text": "U.S. Patent and Trademark Office cancels key Qualcomm patent used in licensing d",
+      "expected": "regulatory_action",
+      "predicted": "regulatory_action",
+      "confidence": 0.9747
+    },
+    {
+      "text": "German Federal Cartel Office designates Amazon as company of paramount significa",
+      "expected": "regulatory_action",
+      "predicted": "regulatory_action",
+      "confidence": 0.9667
+    },
+    {
+      "text": "Taiwan's Fair Trade Commission fines Qualcomm $773 million for anticompetitive l",
+      "expected": "regulatory_action",
+      "predicted": "regulatory_action",
+      "confidence": 0.984
+    },
+    {
+      "text": "SEC issues Wells notice to Uniswap Labs signaling potential enforcement action a",
+      "expected": "regulatory_action",
+      "predicted": "regulatory_action",
+      "confidence": 0.9667
+    },
+    {
+      "text": "Canadian Radio-television Commission orders Netflix to contribute 5% of Canadian",
+      "expected": "regulatory_action",
+      "predicted": "regulatory_action",
+      "confidence": 0.886
+    },
+    {
+      "text": "International Court of Justice rules that fossil fuel companies bear financial r",
+      "expected": "regulatory_action",
+      "predicted": "regulatory_action",
+      "confidence": 0.9391
+    },
+    {
+      "text": "TSMC halts production at Tainan facility following magnitude 7.2 earthquake in s",
+      "expected": "supply_disruption",
+      "predicted": "supply_disruption",
+      "confidence": 0.9778
+    },
+    {
+      "text": "Samsung Electronics reports NAND flash memory production disruption due to conta",
+      "expected": "supply_disruption",
+      "predicted": "supply_disruption",
+      "confidence": 0.9882
+    },
+    {
+      "text": "Suez Canal blockage by container ship grounds global shipping routes affecting $",
+      "expected": "supply_disruption",
+      "predicted": "supply_disruption",
+      "confidence": 0.9681
+    },
+    {
+      "text": "Major fire at Renesas Electronics Naka factory disrupts global automotive chip s",
+      "expected": "supply_disruption",
+      "predicted": "supply_disruption",
+      "confidence": 0.9896
+    },
+    {
+      "text": "Port of Shanghai imposes lockdown restrictions causing severe container shipping",
+      "expected": "supply_disruption",
+      "predicted": "supply_disruption",
+      "confidence": 0.9603
+    },
+    {
+      "text": "Extreme winter storm forces shutdown of Texas petrochemical plants affecting 80%",
+      "expected": "supply_disruption",
+      "predicted": "supply_disruption",
+      "confidence": 0.9912
+    },
+    {
+      "text": "Rio Tinto suspends iron ore operations in Western Australia Pilbara region due t",
+      "expected": "supply_disruption",
+      "predicted": "supply_disruption",
+      "confidence": 0.9022
+    },
+    {
+      "text": "Boeing suspends 737 MAX deliveries after FAA identifies new quality control defe",
+      "expected": "supply_disruption",
+      "predicted": "supply_disruption",
+      "confidence": 0.921
+    },
+    {
+      "text": "Global helium shortage forces semiconductor manufacturers to ration critical etc",
+      "expected": "supply_disruption",
+      "predicted": "supply_disruption",
+      "confidence": 0.9737
+    },
+    {
+      "text": "Drought conditions reduce Panama Canal capacity to 24 daily transits from normal",
+      "expected": "supply_disruption",
+      "predicted": "supply_disruption",
+      "confidence": 0.9728
+    },
+    {
+      "text": "CrowdStrike software update causes worldwide IT outage affecting 8.5 million Mic",
+      "expected": "supply_disruption",
+      "predicted": "supply_disruption",
+      "confidence": 0.9843
+    },
+    {
+      "text": "Ukraine conflict disrupts neon gas supply chain critical for semiconductor litho",
+      "expected": "supply_disruption",
+      "predicted": "supply_disruption",
+      "confidence": 0.828
+    },
+    {
+      "text": "Foxconn Zhengzhou facility faces worker unrest reducing iPhone 14 Pro production",
+      "expected": "supply_disruption",
+      "predicted": "supply_disruption",
+      "confidence": 0.9619
+    },
+    {
+      "text": "Japan's Asahi Kasei factory explosion disrupts global supply of sound-dampening ",
+      "expected": "supply_disruption",
+      "predicted": "supply_disruption",
+      "confidence": 0.9824
+    },
+    {
+      "text": "European natural gas supply crisis forces BASF to curtail chemical production at",
+      "expected": "supply_disruption",
+      "predicted": "supply_disruption",
+      "confidence": 0.9443
+    },
+    {
+      "text": "Tropical cyclone forces closure of Australian lithium mines supplying 40% of glo",
+      "expected": "supply_disruption",
+      "predicted": "supply_disruption",
+      "confidence": 0.9805
+    },
+    {
+      "text": "Rail workers strike in Germany halts Deutsche Bahn freight services disrupting a",
+      "expected": "supply_disruption",
+      "predicted": "supply_disruption",
+      "confidence": 0.9808
+    },
+    {
+      "text": "Contamination incident at AKM Semiconductor factory disrupts audio codec supply ",
+      "expected": "supply_disruption",
+      "predicted": "supply_disruption",
+      "confidence": 0.9879
+    },
+    {
+      "text": "Power grid failure in central China forces temporary shutdown of multiple semico",
+      "expected": "supply_disruption",
+      "predicted": "supply_disruption",
+      "confidence": 0.9921
+    },
+    {
+      "text": "Cybersecurity attack on Colonial Pipeline shuts down 5,500 miles of fuel pipelin",
+      "expected": "supply_disruption",
+      "predicted": "supply_disruption",
+      "confidence": 0.9782
+    },
+    {
+      "text": "Port of Los Angeles reports record container backlog with 100 ships waiting to u",
+      "expected": "supply_disruption",
+      "predicted": "supply_disruption",
+      "confidence": 0.9809
+    },
+    {
+      "text": "Flooding in Thailand devastates Western Digital and Toshiba hard drive factories",
+      "expected": "supply_disruption",
+      "predicted": "supply_disruption",
+      "confidence": 0.9674
+    },
+    {
+      "text": "Stellantis idles North American assembly plants due to shortage of semiconductor",
+      "expected": "supply_disruption",
+      "predicted": "supply_disruption",
+      "confidence": 0.9897
+    },
+    {
+      "text": "Volcanic eruption in Iceland disrupts transatlantic air cargo routes affecting e",
+      "expected": "supply_disruption",
+      "predicted": "supply_disruption",
+      "confidence": 0.9766
+    },
+    {
+      "text": "Strike at BHP Escondida copper mine in Chile threatens 5% of global copper suppl",
+      "expected": "supply_disruption",
+      "predicted": "supply_disruption",
+      "confidence": 0.9803
+    },
+    {
+      "text": "Ransomware attack on JBS meat processing plants forces shutdown of US and Austra",
+      "expected": "supply_disruption",
+      "predicted": "supply_disruption",
+      "confidence": 0.966
+    },
+    {
+      "text": "Severe flooding in Pakistan destroys cotton crop affecting 8% of global supply f",
+      "expected": "supply_disruption",
+      "predicted": "supply_disruption",
+      "confidence": 0.9713
+    },
+    {
+      "text": "Suspension of Russian titanium exports threatens Boeing and Airbus aircraft prod",
+      "expected": "supply_disruption",
+      "predicted": "supply_disruption",
+      "confidence": 0.6317
+    },
+    {
+      "text": "Container shipping rates surge 300% as Red Sea attacks force vessels to reroute ",
+      "expected": "supply_disruption",
+      "predicted": "geopolitical",
+      "confidence": 0.6126
+    },
+    {
+      "text": "Prolonged drought in Taiwan threatens semiconductor water supply at TSMC Hsinchu",
+      "expected": "supply_disruption",
+      "predicted": "supply_disruption",
+      "confidence": 0.9783
+    },
+    {
+      "text": "General Motors recalls 450,000 Bolt EVs due to battery fire risk forcing LG Chem",
+      "expected": "supply_disruption",
+      "predicted": "supply_disruption",
+      "confidence": 0.9708
+    },
+    {
+      "text": "UK driver shortage causes fuel supply crisis with major petrol station chains ra",
+      "expected": "supply_disruption",
+      "predicted": "supply_disruption",
+      "confidence": 0.9607
+    },
+    {
+      "text": "Intel delays volume production of 18A process node citing yield issues at Oregon",
+      "expected": "supply_disruption",
+      "predicted": "supply_disruption",
+      "confidence": 0.9737
+    },
+    {
+      "text": "Magnitude 6.8 earthquake damages Murata Manufacturing capacitor factory disrupti",
+      "expected": "supply_disruption",
+      "predicted": "supply_disruption",
+      "confidence": 0.9832
+    },
+    {
+      "text": "Brazilian port worker strike at Santos disrupts soybean and iron ore exports for",
+      "expected": "supply_disruption",
+      "predicted": "supply_disruption",
+      "confidence": 0.9711
+    },
+    {
+      "text": "Explosion at INEOS chemical plant in Belgium reduces European polypropylene supp",
+      "expected": "supply_disruption",
+      "predicted": "supply_disruption",
+      "confidence": 0.968
+    },
+    {
+      "text": "Pacific typhoon season forces multi-week closure of key shipping lanes between A",
+      "expected": "supply_disruption",
+      "predicted": "supply_disruption",
+      "confidence": 0.9647
+    },
+    {
+      "text": "Infineon Technologies reports extended lead times of 52 weeks for automotive pow",
+      "expected": "supply_disruption",
+      "predicted": "supply_disruption",
+      "confidence": 0.8238
+    },
+    {
+      "text": "Indian pharmaceutical export restrictions on key API ingredients disrupt global ",
+      "expected": "supply_disruption",
+      "predicted": "supply_disruption",
+      "confidence": 0.8455
+    },
+    {
+      "text": "Tesla Gigafactory Berlin production halted after suspected arson at nearby power",
+      "expected": "supply_disruption",
+      "predicted": "supply_disruption",
+      "confidence": 0.9878
+    },
+    {
+      "text": "Global shortage of high-purity quartz forces solar panel manufacturers to reduce",
+      "expected": "supply_disruption",
+      "predicted": "supply_disruption",
+      "confidence": 0.9543
+    },
+    {
+      "text": "Fire at major Sumitomo Electric cable factory disrupts wiring harness supply for",
+      "expected": "supply_disruption",
+      "predicted": "supply_disruption",
+      "confidence": 0.9899
+    },
+    {
+      "text": "South African power utility Eskom implements Stage 6 load shedding affecting min",
+      "expected": "supply_disruption",
+      "predicted": "supply_disruption",
+      "confidence": 0.4001
+    },
+    {
+      "text": "Contaminated baby formula from Abbott Laboratories triggers nationwide recall an",
+      "expected": "supply_disruption",
+      "predicted": "supply_disruption",
+      "confidence": 0.9802
+    },
+    {
+      "text": "Air traffic control system failure grounds all departures from UK airports for s",
+      "expected": "supply_disruption",
+      "predicted": "supply_disruption",
+      "confidence": 0.9874
+    },
+    {
+      "text": "Prolonged strike at Chevron's Gorgon LNG facility in Australia threatens 7% of g",
+      "expected": "supply_disruption",
+      "predicted": "supply_disruption",
+      "confidence": 0.9852
+    },
+    {
+      "text": "Hyundai Motor suspends Ulsan factory operations due to parts supply shortage fro",
+      "expected": "supply_disruption",
+      "predicted": "supply_disruption",
+      "confidence": 0.9735
+    },
+    {
+      "text": "Critical undersea cable break between Singapore and Japan disrupts data traffic ",
+      "expected": "supply_disruption",
+      "predicted": "supply_disruption",
+      "confidence": 0.9719
+    },
+    {
+      "text": "Micron Technology reports DRAM production yield issues at new Hiroshima fab dela",
+      "expected": "supply_disruption",
+      "predicted": "supply_disruption",
+      "confidence": 0.966
+    },
+    {
+      "text": "Global CO2 shortage from fertilizer plant shutdowns disrupts food and beverage p",
+      "expected": "supply_disruption",
+      "predicted": "supply_disruption",
+      "confidence": 0.9874
+    },
+    {
+      "text": "Apple Inc. names Jeff Williams as CEO succeeding Tim Cook who transitions to exe",
+      "expected": "management_change",
+      "predicted": "management_change",
+      "confidence": 0.9857
+    },
+    {
+      "text": "Intel Corporation fires CEO Pat Gelsinger after board loses confidence in turnar",
+      "expected": "management_change",
+      "predicted": "management_change",
+      "confidence": 0.988
+    },
+    {
+      "text": "Boeing appoints new CEO from outside the company as Dave Calhoun steps down amid",
+      "expected": "management_change",
+      "predicted": "management_change",
+      "confidence": 0.9911
+    },
+    {
+      "text": "Nike CEO John Donahoe resigns amid declining sales; board names longtime executi",
+      "expected": "management_change",
+      "predicted": "management_change",
+      "confidence": 0.9902
+    },
+    {
+      "text": "Starbucks replaces CEO Laxman Narasimhan with Chipotle executive Brian Niccol ef",
+      "expected": "management_change",
+      "predicted": "management_change",
+      "confidence": 0.9867
+    },
+    {
+      "text": "Disney board unanimously extends Bob Iger contract as CEO through 2028 while nam",
+      "expected": "management_change",
+      "predicted": "management_change",
+      "confidence": 0.9786
+    },
+    {
+      "text": "Google DeepMind chief Demis Hassabis promoted to CTO of Alphabet reporting direc",
+      "expected": "management_change",
+      "predicted": "management_change",
+      "confidence": 0.9837
+    },
+    {
+      "text": "Goldman Sachs announces departure of co-head of investment banking amid leadersh",
+      "expected": "management_change",
+      "predicted": "management_change",
+      "confidence": 0.9899
+    },
+    {
+      "text": "Tesla board appoints new independent chair as Elon Musk reduces day-to-day manag",
+      "expected": "management_change",
+      "predicted": "management_change",
+      "confidence": 0.9895
+    },
+    {
+      "text": "Citigroup CEO Jane Fraser announces major reorganization eliminating two managem",
+      "expected": "management_change",
+      "predicted": "management_change",
+      "confidence": 0.9817
+    },
+    {
+      "text": "Microsoft names Satya Nadella as Executive Chairman while promoting internal can",
+      "expected": "management_change",
+      "predicted": "management_change",
+      "confidence": 0.9838
+    },
+    {
+      "text": "Amazon CFO Brian Olsavsky announces retirement after 22 years with the company",
+      "expected": "management_change",
+      "predicted": "management_change",
+      "confidence": 0.9872
+    },
+    {
+      "text": "Wells Fargo CEO Charlie Scharf steps down; board begins external search for succ",
+      "expected": "management_change",
+      "predicted": "management_change",
+      "confidence": 0.9892
+    },
+    {
+      "text": "UnitedHealth Group CEO Andrew Witty resigns for personal reasons; board names in",
+      "expected": "management_change",
+      "predicted": "management_change",
+      "confidence": 0.9864
+    },
+    {
+      "text": "Uber co-founder Travis Kalanick sells remaining $2.5 billion stake severing fina",
+      "expected": "management_change",
+      "predicted": "management_change",
+      "confidence": 0.9419
+    },
+    {
+      "text": "JPMorgan Chase announces succession planning process as Jamie Dimon signals reti",
+      "expected": "management_change",
+      "predicted": "management_change",
+      "confidence": 0.9857
+    },
+    {
+      "text": "Netflix co-CEO Ted Sarandos assumes sole CEO role as Greg Peters transitions to ",
+      "expected": "management_change",
+      "predicted": "management_change",
+      "confidence": 0.9817
+    },
+    {
+      "text": "Qualcomm president Cristiano Amon announces executive reorganization merging chi",
+      "expected": "management_change",
+      "predicted": "management_change",
+      "confidence": 0.9847
+    },
+    {
+      "text": "Ford Motor Company replaces CFO amid concerns over electric vehicle division fin",
+      "expected": "management_change",
+      "predicted": "management_change",
+      "confidence": 0.9827
+    },
+    {
+      "text": "Meta Platforms CTO Andrew Bosworth announces departure to pursue venture capital",
+      "expected": "management_change",
+      "predicted": "management_change",
+      "confidence": 0.9868
+    },
+    {
+      "text": "Berkshire Hathaway vice chairman Greg Abel assumes expanded operational control ",
+      "expected": "management_change",
+      "predicted": "management_change",
+      "confidence": 0.9828
+    },
+    {
+      "text": "TSMC founder Morris Chang formally retires from all advisory roles with the comp",
+      "expected": "management_change",
+      "predicted": "management_change",
+      "confidence": 0.975
+    },
+    {
+      "text": "Salesforce co-CEO Bret Taylor resigns to launch AI startup leaving Marc Benioff ",
+      "expected": "management_change",
+      "predicted": "management_change",
+      "confidence": 0.989
+    },
+    {
+      "text": "General Electric CEO Larry Culp announces retirement following successful three-",
+      "expected": "management_change",
+      "predicted": "management_change",
+      "confidence": 0.9883
+    },
+    {
+      "text": "Pfizer board fires CEO Albert Bourla following string of failed acquisitions and",
+      "expected": "management_change",
+      "predicted": "management_change",
+      "confidence": 0.9835
+    },
+    {
+      "text": "Sam Altman briefly ousted as OpenAI CEO by board then reinstated after employee ",
+      "expected": "management_change",
+      "predicted": "management_change",
+      "confidence": 0.9863
+    },
+    {
+      "text": "Stripe co-founders Patrick and John Collison announce new president to lead IPO ",
+      "expected": "management_change",
+      "predicted": "management_change",
+      "confidence": 0.9612
+    },
+    {
+      "text": "AMD CEO Lisa Su named to additional role of chair of the board of directors",
+      "expected": "management_change",
+      "predicted": "management_change",
+      "confidence": 0.9701
+    },
+    {
+      "text": "Chevron appoints new head of upstream operations as part of leadership refresh f",
+      "expected": "management_change",
+      "predicted": "management_change",
+      "confidence": 0.9869
+    },
+    {
+      "text": "Target CEO Brian Cornell announces succession planning with retirement expected ",
+      "expected": "management_change",
+      "predicted": "management_change",
+      "confidence": 0.99
+    },
+    {
+      "text": "Rivian CEO RJ Scaringe restructures leadership team consolidating engineering an",
+      "expected": "management_change",
+      "predicted": "management_change",
+      "confidence": 0.9834
+    },
+    {
+      "text": "NVIDIA Jensen Huang promotes three executives to EVP roles in clearest successio",
+      "expected": "management_change",
+      "predicted": "management_change",
+      "confidence": 0.8892
+    },
+    {
+      "text": "Twitter board fires CEO Parag Agrawal following Elon Musk's completion of $44 bi",
+      "expected": "management_change",
+      "predicted": "management_change",
+      "confidence": 0.9861
+    },
+    {
+      "text": "Sony Interactive Entertainment replaces PlayStation division head Jim Ryan with ",
+      "expected": "management_change",
+      "predicted": "management_change",
+      "confidence": 0.9872
+    },
+    {
+      "text": "Activision Blizzard CEO Bobby Kotick departs following completion of Microsoft a",
+      "expected": "management_change",
+      "predicted": "management_change",
+      "confidence": 0.9874
+    },
+    {
+      "text": "Moderna CEO Stephane Bancel announces sabbatical raising questions about success",
+      "expected": "management_change",
+      "predicted": "management_change",
+      "confidence": 0.9887
+    },
+    {
+      "text": "Shell CEO Wael Sawan announces strategic pivot back to oil and gas reducing rene",
+      "expected": "management_change",
+      "predicted": "management_change",
+      "confidence": 0.9785
+    },
+    {
+      "text": "Coinbase president and COO Emilie Choi departs amid broader executive restructur",
+      "expected": "management_change",
+      "predicted": "management_change",
+      "confidence": 0.9857
+    },
+    {
+      "text": "AstraZeneca CEO Pascal Soriot extends contract through 2030 ending speculation a",
+      "expected": "management_change",
+      "predicted": "management_change",
+      "confidence": 0.9816
+    },
+    {
+      "text": "Volkswagen Group CEO Oliver Blume fires software division CARIAD leadership amid",
+      "expected": "management_change",
+      "predicted": "management_change",
+      "confidence": 0.989
+    },
+    {
+      "text": "Kroger names new Chief Digital Officer to accelerate e-commerce transformation",
+      "expected": "management_change",
+      "predicted": "management_change",
+      "confidence": 0.9813
+    },
+    {
+      "text": "Delta Air Lines CEO Ed Bastian announces succession plan naming president Glen H",
+      "expected": "management_change",
+      "predicted": "management_change",
+      "confidence": 0.9879
+    },
+    {
+      "text": "Snowflake replaces CEO Frank Slootman with Sridhar Ramaswamy amid growth deceler",
+      "expected": "management_change",
+      "predicted": "management_change",
+      "confidence": 0.9859
+    },
+    {
+      "text": "Procter & Gamble appoints new Chief Supply Chain Officer amid logistics cost opt",
+      "expected": "management_change",
+      "predicted": "management_change",
+      "confidence": 0.9855
+    },
+    {
+      "text": "Epic Games founder Tim Sweeney fires 16% of workforce and restructures executive",
+      "expected": "management_change",
+      "predicted": "management_change",
+      "confidence": 0.9865
+    },
+    {
+      "text": "Arm Holdings CEO Rene Haas outlines organizational restructuring separating chip",
+      "expected": "management_change",
+      "predicted": "management_change",
+      "confidence": 0.9467
+    },
+    {
+      "text": "Abbott Laboratories CEO Robert Ford announces retirement effective end of fiscal",
+      "expected": "management_change",
+      "predicted": "management_change",
+      "confidence": 0.9866
+    },
+    {
+      "text": "Toyota Motor Corporation president Akio Toyoda steps down as CEO but remains cha",
+      "expected": "management_change",
+      "predicted": "management_change",
+      "confidence": 0.9871
+    },
+    {
+      "text": "Goldman Sachs promotes Ashok Varadhan and Dan Dees as co-heads of banking and ma",
+      "expected": "management_change",
+      "predicted": "management_change",
+      "confidence": 0.9756
+    },
+    {
+      "text": "Pinterest CEO Bill Ready resigns after less than two years amid strategic disagr",
+      "expected": "management_change",
+      "predicted": "management_change",
+      "confidence": 0.9892
+    },
+    {
+      "text": "Microsoft completes $69 billion acquisition of Activision Blizzard after CMA app",
+      "expected": "merger_acquisition",
+      "predicted": "merger_acquisition",
+      "confidence": 0.9797
+    },
+    {
+      "text": "Exxon Mobil announces $60 billion all-stock acquisition of Pioneer Natural Resou",
+      "expected": "merger_acquisition",
+      "predicted": "merger_acquisition",
+      "confidence": 0.9851
+    },
+    {
+      "text": "Broadcom closes $61 billion acquisition of VMware transforming into infrastructu",
+      "expected": "merger_acquisition",
+      "predicted": "merger_acquisition",
+      "confidence": 0.9801
+    },
+    {
+      "text": "Chevron agrees to acquire Hess Corporation in $53 billion all-stock deal for Guy",
+      "expected": "merger_acquisition",
+      "predicted": "merger_acquisition",
+      "confidence": 0.9684
+    },
+    {
+      "text": "Cisco Systems completes $28 billion acquisition of Splunk for cybersecurity and ",
+      "expected": "merger_acquisition",
+      "predicted": "merger_acquisition",
+      "confidence": 0.9794
+    },
+    {
+      "text": "AbbVie to acquire ImmunoGen for $10.1 billion gaining antibody-drug conjugate ca",
+      "expected": "merger_acquisition",
+      "predicted": "merger_acquisition",
+      "confidence": 0.9731
+    },
+    {
+      "text": "Capital One announces $35.3 billion acquisition of Discover Financial Services c",
+      "expected": "merger_acquisition",
+      "predicted": "merger_acquisition",
+      "confidence": 0.9827
+    },
+    {
+      "text": "Pfizer completes $43 billion acquisition of Seagen bolstering oncology pipeline ",
+      "expected": "merger_acquisition",
+      "predicted": "merger_acquisition",
+      "confidence": 0.9645
+    },
+    {
+      "text": "Adobe terminates $20 billion acquisition of Figma after regulatory opposition fr",
+      "expected": "merger_acquisition",
+      "predicted": "merger_acquisition",
+      "confidence": 0.9486
+    },
+    {
+      "text": "Nippon Steel proposes $14.9 billion acquisition of United States Steel Corporati",
+      "expected": "merger_acquisition",
+      "predicted": "merger_acquisition",
+      "confidence": 0.9721
+    },
+    {
+      "text": "Synopsys announces $35 billion acquisition of Ansys combining EDA tools with eng",
+      "expected": "merger_acquisition",
+      "predicted": "merger_acquisition",
+      "confidence": 0.9667
+    },
+    {
+      "text": "Johnson & Johnson spins off consumer health division as independent company name",
+      "expected": "merger_acquisition",
+      "predicted": "merger_acquisition",
+      "confidence": 0.9445
+    },
+    {
+      "text": "Mars Inc. agrees to acquire Kellanova for $36 billion in largest food industry d",
+      "expected": "merger_acquisition",
+      "predicted": "merger_acquisition",
+      "confidence": 0.9714
+    },
+    {
+      "text": "General Electric completes three-way split into GE Aerospace, GE Vernova, and GE",
+      "expected": "merger_acquisition",
+      "predicted": "merger_acquisition",
+      "confidence": 0.925
+    },
+    {
+      "text": "Danaher Corporation spins off environmental and applied solutions segment as ind",
+      "expected": "merger_acquisition",
+      "predicted": "merger_acquisition",
+      "confidence": 0.9389
+    },
+    {
+      "text": "Oracle acquires Cerner for $28.3 billion expanding into healthcare IT and electr",
+      "expected": "merger_acquisition",
+      "predicted": "merger_acquisition",
+      "confidence": 0.9815
+    },
+    {
+      "text": "Hewlett Packard Enterprise agrees to acquire Juniper Networks for $14 billion in",
+      "expected": "merger_acquisition",
+      "predicted": "merger_acquisition",
+      "confidence": 0.9774
+    },
+    {
+      "text": "Linde plc agrees to acquire BOC Group rival in $8 billion industrial gas consoli",
+      "expected": "merger_acquisition",
+      "predicted": "merger_acquisition",
+      "confidence": 0.9779
+    },
+    {
+      "text": "ConocoPhillips announces $22.5 billion acquisition of Marathon Oil expanding Per",
+      "expected": "merger_acquisition",
+      "predicted": "merger_acquisition",
+      "confidence": 0.9839
+    },
+    {
+      "text": "Merck acquires Prometheus Biosciences for $10.8 billion gaining pipeline of auto",
+      "expected": "merger_acquisition",
+      "predicted": "merger_acquisition",
+      "confidence": 0.984
+    },
+    {
+      "text": "Alphabet subsidiary Google agrees to acquire cybersecurity firm Wiz for $23 bill",
+      "expected": "merger_acquisition",
+      "predicted": "merger_acquisition",
+      "confidence": 0.9788
+    },
+    {
+      "text": "BlackRock completes $12.5 billion acquisition of Global Infrastructure Partners",
+      "expected": "merger_acquisition",
+      "predicted": "merger_acquisition",
+      "confidence": 0.983
+    },
+    {
+      "text": "Amgen closes $28 billion acquisition of Horizon Therapeutics gaining rare diseas",
+      "expected": "merger_acquisition",
+      "predicted": "merger_acquisition",
+      "confidence": 0.9836
+    },
+    {
+      "text": "Emerson Electric acquires National Instruments for $8.2 billion in test and meas",
+      "expected": "merger_acquisition",
+      "predicted": "merger_acquisition",
+      "confidence": 0.9799
+    },
+    {
+      "text": "Liberty Media completes merger with Formula One Group creating combined sports e",
+      "expected": "merger_acquisition",
+      "predicted": "merger_acquisition",
+      "confidence": 0.9405
+    },
+    {
+      "text": "Dassault Systemes acquires Medidata Solutions for $5.8 billion in life sciences ",
+      "expected": "merger_acquisition",
+      "predicted": "merger_acquisition",
+      "confidence": 0.98
+    },
+    {
+      "text": "Palo Alto Networks acquires Talon Cyber Security for $625 million expanding ente",
+      "expected": "merger_acquisition",
+      "predicted": "merger_acquisition",
+      "confidence": 0.9778
+    },
+    {
+      "text": "Roivant Sciences sells Telavant to Roche for $7.1 billion after successful IBD d",
+      "expected": "merger_acquisition",
+      "predicted": "merger_acquisition",
+      "confidence": 0.9761
+    },
+    {
+      "text": "Silver Lake Partners takes Qualtrics private in $12.5 billion deal following SAP",
+      "expected": "merger_acquisition",
+      "predicted": "merger_acquisition",
+      "confidence": 0.9737
+    },
+    {
+      "text": "Novo Holdings agrees to acquire contract manufacturer Catalent for $16.5 billion",
+      "expected": "merger_acquisition",
+      "predicted": "merger_acquisition",
+      "confidence": 0.9746
+    },
+    {
+      "text": "Walt Disney Company divests India streaming operations through merger with Relia",
+      "expected": "merger_acquisition",
+      "predicted": "merger_acquisition",
+      "confidence": 0.9667
+    },
+    {
+      "text": "AMD completes $49 billion acquisition of Xilinx expanding into FPGA and adaptive",
+      "expected": "merger_acquisition",
+      "predicted": "merger_acquisition",
+      "confidence": 0.9722
+    },
+    {
+      "text": "Brookfield Asset Management acquires Origin Energy for $10.2 billion in Australi",
+      "expected": "merger_acquisition",
+      "predicted": "merger_acquisition",
+      "confidence": 0.983
+    },
+    {
+      "text": "Intercontinental Exchange completes $11.7 billion acquisition of Black Knight fo",
+      "expected": "merger_acquisition",
+      "predicted": "merger_acquisition",
+      "confidence": 0.9836
+    },
+    {
+      "text": "Spirit Airlines and JetBlue Airways abandon $3.8 billion merger after federal ju",
+      "expected": "merger_acquisition",
+      "predicted": "merger_acquisition",
+      "confidence": 0.9138
+    },
+    {
+      "text": "Lululemon Athletica acquires home fitness company Mirror for $500 million in dir",
+      "expected": "merger_acquisition",
+      "predicted": "merger_acquisition",
+      "confidence": 0.9804
+    },
+    {
+      "text": "Thoma Bravo takes Coupa Software private in $8 billion enterprise procurement te",
+      "expected": "merger_acquisition",
+      "predicted": "merger_acquisition",
+      "confidence": 0.8918
+    },
+    {
+      "text": "Saudi Aramco acquires 10% stake in Chinese refiner Rongsheng Petrochemical for $",
+      "expected": "merger_acquisition",
+      "predicted": "merger_acquisition",
+      "confidence": 0.9734
+    },
+    {
+      "text": "TPG Inc. agrees to acquire majority stake in Creative Artists Agency at $7 billi",
+      "expected": "merger_acquisition",
+      "predicted": "merger_acquisition",
+      "confidence": 0.9778
+    },
+    {
+      "text": "Renault Group and Nissan Motor restructure alliance with Renault reducing stake ",
+      "expected": "merger_acquisition",
+      "predicted": "merger_acquisition",
+      "confidence": 0.3748
+    },
+    {
+      "text": "CVS Health completes $8 billion acquisition of primary care provider Oak Street ",
+      "expected": "merger_acquisition",
+      "predicted": "merger_acquisition",
+      "confidence": 0.9827
+    },
+    {
+      "text": "Verizon Communications acquires Frontier Communications for $20 billion in fiber",
+      "expected": "merger_acquisition",
+      "predicted": "merger_acquisition",
+      "confidence": 0.9834
+    },
+    {
+      "text": "Ares Management acquires majority stake in infrastructure services firm from Bla",
+      "expected": "merger_acquisition",
+      "predicted": "merger_acquisition",
+      "confidence": 0.9817
+    },
+    {
+      "text": "Amazon acquires primary care provider One Medical for $3.9 billion expanding hea",
+      "expected": "merger_acquisition",
+      "predicted": "merger_acquisition",
+      "confidence": 0.9815
+    },
+    {
+      "text": "EQT AB agrees to acquire Baring Private Equity Asia for $7.5 billion creating pa",
+      "expected": "merger_acquisition",
+      "predicted": "merger_acquisition",
+      "confidence": 0.9798
+    },
+    {
+      "text": "Citigroup divests consumer banking operations in 14 international markets as par",
+      "expected": "merger_acquisition",
+      "predicted": "merger_acquisition",
+      "confidence": 0.9481
+    },
+    {
+      "text": "SK Hynix completes $9 billion acquisition of Intel's NAND flash memory business",
+      "expected": "merger_acquisition",
+      "predicted": "merger_acquisition",
+      "confidence": 0.9704
+    },
+    {
+      "text": "Bain Capital acquires Evident Scientific from Olympus Corporation for $3.2 billi",
+      "expected": "merger_acquisition",
+      "predicted": "merger_acquisition",
+      "confidence": 0.9822
+    },
+    {
+      "text": "TotalEnergies acquires 50% stake in offshore wind developer Clearway Energy for ",
+      "expected": "merger_acquisition",
+      "predicted": "merger_acquisition",
+      "confidence": 0.9811
+    },
+    {
+      "text": "PayPal explores strategic alternatives for Honey rewards division including poss",
+      "expected": "merger_acquisition",
+      "predicted": "merger_acquisition",
+      "confidence": 0.8483
+    },
+    {
+      "text": "Tesla reduces Model Y prices by 15% across all markets in bid to boost demand am",
+      "expected": "pricing_change",
+      "predicted": "pricing_change",
+      "confidence": 0.9877
+    },
+    {
+      "text": "Amazon Web Services announces 30% price reduction on core EC2 compute and S3 sto",
+      "expected": "pricing_change",
+      "predicted": "pricing_change",
+      "confidence": 0.8681
+    },
+    {
+      "text": "Netflix raises standard plan subscription price by $2 to $17.99 per month in Uni",
+      "expected": "pricing_change",
+      "predicted": "pricing_change",
+      "confidence": 0.9874
+    },
+    {
+      "text": "Apple increases App Store commission take to 30% for digital goods subscriptions",
+      "expected": "pricing_change",
+      "predicted": "pricing_change",
+      "confidence": 0.9878
+    },
+    {
+      "text": "Saudi Arabia announces unexpected 1 million barrel per day voluntary oil product",
+      "expected": "pricing_change",
+      "predicted": "pricing_change",
+      "confidence": 0.7567
+    },
+    {
+      "text": "OPEC+ agrees to extend production cuts through 2025 removing 2.2 million barrels",
+      "expected": "pricing_change",
+      "predicted": "pricing_change",
+      "confidence": 0.6234
+    },
+    {
+      "text": "Eli Lilly cuts list price of Mounjaro weight loss drug by 50% to $500 per month ",
+      "expected": "pricing_change",
+      "predicted": "pricing_change",
+      "confidence": 0.9905
+    },
+    {
+      "text": "Disney increases Disney+ ad-free subscription price by 27% to $15.99 per month",
+      "expected": "pricing_change",
+      "predicted": "pricing_change",
+      "confidence": 0.9777
+    },
+    {
+      "text": "Microsoft raises Microsoft 365 enterprise subscription prices by 20% citing AI i",
+      "expected": "pricing_change",
+      "predicted": "pricing_change",
+      "confidence": 0.9893
+    },
+    {
+      "text": "Intel slashes data center GPU prices by 40% in aggressive move to compete with N",
+      "expected": "pricing_change",
+      "predicted": "pricing_change",
+      "confidence": 0.987
+    },
+    {
+      "text": "Costco raises annual membership fees by $5 for first time in seven years to $65 ",
+      "expected": "pricing_change",
+      "predicted": "pricing_change",
+      "confidence": 0.9875
+    },
+    {
+      "text": "Google Cloud Platform announces sustained-use pricing discounts of up to 40% to ",
+      "expected": "pricing_change",
+      "predicted": "pricing_change",
+      "confidence": 0.9851
+    },
+    {
+      "text": "Novo Nordisk reduces Wegovy list price by 40% following political pressure on GL",
+      "expected": "pricing_change",
+      "predicted": "pricing_change",
+      "confidence": 0.9891
+    },
+    {
+      "text": "Uber implements surge pricing cap limiting peak-hour multiplier to 2x in major U",
+      "expected": "pricing_change",
+      "predicted": "pricing_change",
+      "confidence": 0.9688
+    },
+    {
+      "text": "Samsung cuts Galaxy S24 Ultra pricing by $200 in direct competitive response to ",
+      "expected": "pricing_change",
+      "predicted": "pricing_change",
+      "confidence": 0.9862
+    },
+    {
+      "text": "Adobe increases Creative Cloud subscription prices by 9% across all individual a",
+      "expected": "pricing_change",
+      "predicted": "pricing_change",
+      "confidence": 0.9852
+    },
+    {
+      "text": "Amazon raises Prime membership annual fee by $20 to $159 citing increased shippi",
+      "expected": "pricing_change",
+      "predicted": "pricing_change",
+      "confidence": 0.9882
+    },
+    {
+      "text": "Ford Motor Company reduces Mustang Mach-E pricing by up to $8,100 to match Tesla",
+      "expected": "pricing_change",
+      "predicted": "pricing_change",
+      "confidence": 0.9888
+    },
+    {
+      "text": "Spotify raises premium subscription price by $1 to $11.99 per month in 53 market",
+      "expected": "pricing_change",
+      "predicted": "pricing_change",
+      "confidence": 0.9858
+    },
+    {
+      "text": "TSMC increases advanced node wafer prices by 8% for 3nm and below effective next",
+      "expected": "pricing_change",
+      "predicted": "pricing_change",
+      "confidence": 0.9802
+    },
+    {
+      "text": "Rivian raises R1T and R1S vehicle prices by 20% citing persistent supply chain c",
+      "expected": "pricing_change",
+      "predicted": "pricing_change",
+      "confidence": 0.9872
+    },
+    {
+      "text": "Meta introduces $14.99 monthly subscription fee for ad-free Instagram and Facebo",
+      "expected": "pricing_change",
+      "predicted": "pricing_change",
+      "confidence": 0.9178
+    },
+    {
+      "text": "General Motors cuts Chevrolet Blazer EV price by $6,250 following slow initial s",
+      "expected": "pricing_change",
+      "predicted": "pricing_change",
+      "confidence": 0.9864
+    },
+    {
+      "text": "Oracle offers 50% discount on cloud infrastructure pricing for customers migrati",
+      "expected": "pricing_change",
+      "predicted": "pricing_change",
+      "confidence": 0.9769
+    },
+    {
+      "text": "United Airlines introduces basic economy fare class with 30% lower prices but no",
+      "expected": "pricing_change",
+      "predicted": "pricing_change",
+      "confidence": 0.8866
+    },
+    {
+      "text": "Salesforce increases Data Cloud pricing by 35% reflecting AI-powered analytics f",
+      "expected": "pricing_change",
+      "predicted": "pricing_change",
+      "confidence": 0.9481
+    },
+    {
+      "text": "BYD reduces Seal sedan pricing below $25,000 in China intensifying EV price war ",
+      "expected": "pricing_change",
+      "predicted": "pricing_change",
+      "confidence": 0.9695
+    },
+    {
+      "text": "Target Corporation implements broad price reductions on 5,000 everyday essential",
+      "expected": "pricing_change",
+      "predicted": "pricing_change",
+      "confidence": 0.9592
+    },
+    {
+      "text": "Qualcomm raises licensing fees for 5G patents by 15% affecting major smartphone ",
+      "expected": "pricing_change",
+      "predicted": "pricing_change",
+      "confidence": 0.9861
+    },
+    {
+      "text": "Shopify reduces payment processing fees by 10 basis points for merchants on Plus",
+      "expected": "pricing_change",
+      "predicted": "pricing_change",
+      "confidence": 0.9898
+    },
+    {
+      "text": "NIO introduces battery rental subscription option reducing upfront vehicle purch",
+      "expected": "pricing_change",
+      "predicted": "pricing_change",
+      "confidence": 0.9816
+    },
+    {
+      "text": "Warner Bros. Discovery raises Max ad-free plan price by $1 to $16.99 per month a",
+      "expected": "pricing_change",
+      "predicted": "pricing_change",
+      "confidence": 0.9871
+    },
+    {
+      "text": "Starbucks increases average beverage prices by 6% across US locations citing lab",
+      "expected": "pricing_change",
+      "predicted": "pricing_change",
+      "confidence": 0.9765
+    },
+    {
+      "text": "AMD undercuts NVIDIA by pricing MI300X AI accelerator 30% below comparable H100 ",
+      "expected": "pricing_change",
+      "predicted": "pricing_change",
+      "confidence": 0.9357
+    },
+    {
+      "text": "Walmart announces rollback pricing on 7,000 items as part of aggressive deflatio",
+      "expected": "pricing_change",
+      "predicted": "pricing_change",
+      "confidence": 0.8064
+    },
+    {
+      "text": "Pfizer reduces list price of COVID-19 antiviral Paxlovid by 65% for uninsured pa",
+      "expected": "pricing_change",
+      "predicted": "pricing_change",
+      "confidence": 0.9824
+    },
+    {
+      "text": "Airbnb introduces 15% service fee cap for guests in response to backlash over hi",
+      "expected": "pricing_change",
+      "predicted": "pricing_change",
+      "confidence": 0.9816
+    },
+    {
+      "text": "DoorDash eliminates delivery fees for DashPass subscribers ordering from restaur",
+      "expected": "pricing_change",
+      "predicted": "pricing_change",
+      "confidence": 0.9627
+    },
+    {
+      "text": "Boeing raises 737 MAX list prices by 5% reflecting strong order backlog and prod",
+      "expected": "pricing_change",
+      "predicted": "pricing_change",
+      "confidence": 0.9785
+    },
+    {
+      "text": "CVS Health reduces prices on over 1,500 store-brand health products by average o",
+      "expected": "pricing_change",
+      "predicted": "pricing_change",
+      "confidence": 0.9779
+    },
+    {
+      "text": "Nvidia raises H200 AI GPU pricing by 12% amid persistent supply constraints and ",
+      "expected": "pricing_change",
+      "predicted": "pricing_change",
+      "confidence": 0.987
+    },
+    {
+      "text": "Chevron lowers gasoline prices at company-owned stations by $0.15 per gallon in ",
+      "expected": "pricing_change",
+      "predicted": "pricing_change",
+      "confidence": 0.9873
+    },
+    {
+      "text": "CrowdStrike introduces consumption-based pricing model replacing traditional per",
+      "expected": "pricing_change",
+      "predicted": "pricing_change",
+      "confidence": 0.9462
+    },
+    {
+      "text": "Toyota raises MSRP on all RAV4 hybrid models by $1,500 due to continued strong d",
+      "expected": "pricing_change",
+      "predicted": "pricing_change",
+      "confidence": 0.9856
+    },
+    {
+      "text": "Broadcom increases VMware subscription prices by 300% following acquisition trig",
+      "expected": "pricing_change",
+      "predicted": "pricing_change",
+      "confidence": 0.9824
+    },
+    {
+      "text": "Delta Air Lines implements dynamic award pricing eliminating fixed mileage redem",
+      "expected": "pricing_change",
+      "predicted": "pricing_change",
+      "confidence": 0.9332
+    },
+    {
+      "text": "Albemarle reduces lithium contract prices by 20% as oversupply conditions persis",
+      "expected": "pricing_change",
+      "predicted": "pricing_change",
+      "confidence": 0.9873
+    },
+    {
+      "text": "McDonald's introduces $5 value meal nationwide in response to consumer pushback ",
+      "expected": "pricing_change",
+      "predicted": "pricing_change",
+      "confidence": 0.9798
+    },
+    {
+      "text": "ServiceNow raises per-user pricing by 8% for new enterprise contracts beginning ",
+      "expected": "pricing_change",
+      "predicted": "pricing_change",
+      "confidence": 0.9844
+    },
+    {
+      "text": "Lucid Motors cuts Air sedan pricing by $13,000 following disappointing demand in",
+      "expected": "pricing_change",
+      "predicted": "pricing_change",
+      "confidence": 0.9595
+    },
+    {
+      "text": "Google DeepMind achieves breakthrough in protein structure prediction with Alpha",
+      "expected": "tech_breakthrough",
+      "predicted": "tech_breakthrough",
+      "confidence": 0.9775
+    },
+    {
+      "text": "OpenAI demonstrates GPT-5 with PhD-level reasoning capabilities across mathemati",
+      "expected": "tech_breakthrough",
+      "predicted": "tech_breakthrough",
+      "confidence": 0.9802
+    },
+    {
+      "text": "IBM announces 1,000+ qubit quantum processor Condor achieving quantum advantage ",
+      "expected": "tech_breakthrough",
+      "predicted": "tech_breakthrough",
+      "confidence": 0.6556
+    },
+    {
+      "text": "NVIDIA reveals Blackwell B200 GPU architecture with 20 petaflops of AI inference",
+      "expected": "tech_breakthrough",
+      "predicted": "tech_breakthrough",
+      "confidence": 0.903
+    },
+    {
+      "text": "MIT researchers develop solid-state battery achieving 10,000 charge cycles with ",
+      "expected": "tech_breakthrough",
+      "predicted": "tech_breakthrough",
+      "confidence": 0.9825
+    },
+    {
+      "text": "Boston Dynamics demonstrates autonomous humanoid robot performing complex wareho",
+      "expected": "tech_breakthrough",
+      "predicted": "tech_breakthrough",
+      "confidence": 0.9732
+    },
+    {
+      "text": "Google Quantum AI achieves error-corrected quantum computation milestone using s",
+      "expected": "tech_breakthrough",
+      "predicted": "tech_breakthrough",
+      "confidence": 0.9859
+    },
+    {
+      "text": "Tesla FSD v13 achieves Level 4 autonomous driving certification from NHTSA in co",
+      "expected": "tech_breakthrough",
+      "predicted": "tech_breakthrough",
+      "confidence": 0.9051
+    },
+    {
+      "text": "Meta AI releases Llama 4 open-source language model matching GPT-4 performance a",
+      "expected": "tech_breakthrough",
+      "predicted": "tech_breakthrough",
+      "confidence": 0.8922
+    },
+    {
+      "text": "Samsung demonstrates 2nm GAA transistor technology achieving 40% power reduction",
+      "expected": "tech_breakthrough",
+      "predicted": "tech_breakthrough",
+      "confidence": 0.957
+    },
+    {
+      "text": "Anthropic publishes research achieving interpretable neural network weights for ",
+      "expected": "tech_breakthrough",
+      "predicted": "tech_breakthrough",
+      "confidence": 0.9608
+    },
+    {
+      "text": "CRISPR Therapeutics receives approval for first gene editing therapy treating si",
+      "expected": "tech_breakthrough",
+      "predicted": "tech_breakthrough",
+      "confidence": 0.7699
+    },
+    {
+      "text": "Moderna demonstrates successful Phase 2 results for personalized mRNA cancer vac",
+      "expected": "tech_breakthrough",
+      "predicted": "tech_breakthrough",
+      "confidence": 0.9706
+    },
+    {
+      "text": "Apple neural engine team achieves on-device large language model inference with ",
+      "expected": "tech_breakthrough",
+      "predicted": "tech_breakthrough",
+      "confidence": 0.9777
+    },
+    {
+      "text": "TSMC announces successful tape-out of 1.4nm process technology two years ahead o",
+      "expected": "tech_breakthrough",
+      "predicted": "tech_breakthrough",
+      "confidence": 0.8703
+    },
+    {
+      "text": "SpaceX Starship completes first successful orbital flight and booster landing on",
+      "expected": "tech_breakthrough",
+      "predicted": "tech_breakthrough",
+      "confidence": 0.8834
+    },
+    {
+      "text": "DeepMind develops AI system that discovers new mathematical theorems verified by",
+      "expected": "tech_breakthrough",
+      "predicted": "tech_breakthrough",
+      "confidence": 0.9118
+    },
+    {
+      "text": "Researchers at Stanford achieve room-temperature superconductivity at 1 gigapasc",
+      "expected": "tech_breakthrough",
+      "predicted": "tech_breakthrough",
+      "confidence": 0.9814
+    },
+    {
+      "text": "Microsoft Research demonstrates AI model capable of writing verified bug-free co",
+      "expected": "tech_breakthrough",
+      "predicted": "tech_breakthrough",
+      "confidence": 0.9783
+    },
+    {
+      "text": "Intel Labs announces photonic computing chip integrating optical interconnects w",
+      "expected": "tech_breakthrough",
+      "predicted": "product_launch",
+      "confidence": 0.6826
+    },
+    {
+      "text": "BioNTech demonstrates individualized neoantigen therapy showing 40% improvement ",
+      "expected": "tech_breakthrough",
+      "predicted": "tech_breakthrough",
+      "confidence": 0.9621
+    },
+    {
+      "text": "Toyota develops solid-state battery for EVs achieving 900-mile range with 10-min",
+      "expected": "tech_breakthrough",
+      "predicted": "tech_breakthrough",
+      "confidence": 0.919
+    },
+    {
+      "text": "Cerebras Systems launches wafer-scale AI training system achieving linear scalin",
+      "expected": "tech_breakthrough",
+      "predicted": "tech_breakthrough",
+      "confidence": 0.7779
+    },
+    {
+      "text": "Google Research team achieves breakthrough in nuclear fusion simulation using qu",
+      "expected": "tech_breakthrough",
+      "predicted": "tech_breakthrough",
+      "confidence": 0.9689
+    },
+    {
+      "text": "ARM develops new processor architecture achieving 2x performance per watt versus",
+      "expected": "tech_breakthrough",
+      "predicted": "tech_breakthrough",
+      "confidence": 0.9556
+    },
+    {
+      "text": "Novartis CAR-T cell therapy demonstrates complete remission in 80% of aggressive",
+      "expected": "tech_breakthrough",
+      "predicted": "tech_breakthrough",
+      "confidence": 0.9614
+    },
+    {
+      "text": "Amazon Robotics develops fully autonomous warehouse system requiring zero human ",
+      "expected": "tech_breakthrough",
+      "predicted": "tech_breakthrough",
+      "confidence": 0.9632
+    },
+    {
+      "text": "ASML demonstrates next-generation High-NA EUV lithography achieving sub-8nm patt",
+      "expected": "tech_breakthrough",
+      "predicted": "tech_breakthrough",
+      "confidence": 0.9866
+    },
+    {
+      "text": "Neuralink completes first successful human brain-computer interface implant enab",
+      "expected": "tech_breakthrough",
+      "predicted": "tech_breakthrough",
+      "confidence": 0.9288
+    },
+    {
+      "text": "Researchers achieve quantum internet prototype transmitting entangled photons ov",
+      "expected": "tech_breakthrough",
+      "predicted": "tech_breakthrough",
+      "confidence": 0.9655
+    },
+    {
+      "text": "Waymo autonomous vehicles complete 1 billion miles of fully driverless operation",
+      "expected": "tech_breakthrough",
+      "predicted": "tech_breakthrough",
+      "confidence": 0.9599
+    },
+    {
+      "text": "DARPA-funded team demonstrates hypersonic scramjet engine sustaining Mach 7 flig",
+      "expected": "tech_breakthrough",
+      "predicted": "tech_breakthrough",
+      "confidence": 0.984
+    },
+    {
+      "text": "Illumina sequences complete human genome in under 60 minutes using new chemistry",
+      "expected": "tech_breakthrough",
+      "predicted": "tech_breakthrough",
+      "confidence": 0.9562
+    },
+    {
+      "text": "Graphcore develops next-generation IPU achieving 10x improvement in LLM training",
+      "expected": "tech_breakthrough",
+      "predicted": "tech_breakthrough",
+      "confidence": 0.967
+    },
+    {
+      "text": "Berkeley Lab researchers create new catalyst enabling direct air capture of CO2 ",
+      "expected": "tech_breakthrough",
+      "predicted": "tech_breakthrough",
+      "confidence": 0.9427
+    },
+    {
+      "text": "Baidu demonstrates autonomous driving system operating without safety driver in ",
+      "expected": "tech_breakthrough",
+      "predicted": "tech_breakthrough",
+      "confidence": 0.9798
+    },
+    {
+      "text": "Samsung achieves 3D NAND flash memory stacking beyond 300 layers with industry-l",
+      "expected": "tech_breakthrough",
+      "predicted": "tech_breakthrough",
+      "confidence": 0.9859
+    },
+    {
+      "text": "Oxford Nanopore delivers real-time pathogen genomic sequencing in under 30 minut",
+      "expected": "tech_breakthrough",
+      "predicted": "tech_breakthrough",
+      "confidence": 0.9509
+    },
+    {
+      "text": "Boston Metal demonstrates commercial-scale molten oxide electrolysis producing z",
+      "expected": "tech_breakthrough",
+      "predicted": "tech_breakthrough",
+      "confidence": 0.9829
+    },
+    {
+      "text": "Qualcomm neuromorphic computing team develops chip mimicking human brain synapti",
+      "expected": "tech_breakthrough",
+      "predicted": "tech_breakthrough",
+      "confidence": 0.9482
+    },
+    {
+      "text": "Form Energy demonstrates 100-hour iron-air battery system enabling seasonal grid",
+      "expected": "tech_breakthrough",
+      "predicted": "tech_breakthrough",
+      "confidence": 0.9779
+    },
+    {
+      "text": "Alphabet subsidiary Isomorphic Labs identifies three novel drug candidates using",
+      "expected": "tech_breakthrough",
+      "predicted": "tech_breakthrough",
+      "confidence": 0.8764
+    },
+    {
+      "text": "Honda and General Motors unveil jointly developed solid-state EV battery achievi",
+      "expected": "tech_breakthrough",
+      "predicted": "tech_breakthrough",
+      "confidence": 0.5942
+    },
+    {
+      "text": "Intel demonstrates fully integrated silicon photonics transceiver operating at 1",
+      "expected": "tech_breakthrough",
+      "predicted": "tech_breakthrough",
+      "confidence": 0.9758
+    },
+    {
+      "text": "Vertex Pharmaceuticals CRISPR gene therapy cures Type 1 diabetes in Phase 2 clin",
+      "expected": "tech_breakthrough",
+      "predicted": "tech_breakthrough",
+      "confidence": 0.9297
+    },
+    {
+      "text": "Commonwealth Fusion Systems achieves net energy gain from compact fusion reactor",
+      "expected": "tech_breakthrough",
+      "predicted": "tech_breakthrough",
+      "confidence": 0.9783
+    },
+    {
+      "text": "NVIDIA demonstrates digital twin technology simulating entire semiconductor fab ",
+      "expected": "tech_breakthrough",
+      "predicted": "tech_breakthrough",
+      "confidence": 0.9737
+    },
+    {
+      "text": "Recursion Pharmaceuticals AI platform discovers novel antibiotic effective again",
+      "expected": "tech_breakthrough",
+      "predicted": "tech_breakthrough",
+      "confidence": 0.8853
+    },
+    {
+      "text": "Rivian develops 800V EV architecture enabling 300-mile range addition in 15 minu",
+      "expected": "tech_breakthrough",
+      "predicted": "tech_breakthrough",
+      "confidence": 0.9575
+    },
+    {
+      "text": "Google Fiber achieves 100 Gbps residential internet service using next-generatio",
+      "expected": "tech_breakthrough",
+      "predicted": "tech_breakthrough",
+      "confidence": 0.9492
+    },
+    {
+      "text": "Microsoft invests $10 billion in OpenAI securing exclusive cloud computing right",
+      "expected": "partnership",
+      "predicted": "partnership",
+      "confidence": 0.8953
+    },
+    {
+      "text": "Apple and Goldman Sachs launch Apple Savings account offering 4.15% APY integrat",
+      "expected": "partnership",
+      "predicted": "partnership",
+      "confidence": 0.8593
+    },
+    {
+      "text": "NVIDIA partners with Mercedes-Benz to deploy DRIVE Orin platform across entire n",
+      "expected": "partnership",
+      "predicted": "partnership",
+      "confidence": 0.9538
+    },
+    {
+      "text": "Google Cloud signs $1 billion multi-year deal with Mayo Clinic for AI-powered he",
+      "expected": "partnership",
+      "predicted": "partnership",
+      "confidence": 0.7979
+    },
+    {
+      "text": "Amazon and Stellantis announce partnership to deploy custom electric delivery va",
+      "expected": "partnership",
+      "predicted": "partnership",
+      "confidence": 0.9797
+    },
+    {
+      "text": "Samsung and Google deepen partnership integrating Gemini AI across Galaxy smartp",
+      "expected": "partnership",
+      "predicted": "partnership",
+      "confidence": 0.9797
+    },
+    {
+      "text": "Pfizer and BioNTech extend mRNA vaccine collaboration through 2030 covering six ",
+      "expected": "partnership",
+      "predicted": "partnership",
+      "confidence": 0.9803
+    },
+    {
+      "text": "Oracle and NVIDIA announce expanded partnership for sovereign AI cloud infrastru",
+      "expected": "partnership",
+      "predicted": "partnership",
+      "confidence": 0.9828
+    },
+    {
+      "text": "Walmart partners with Salesforce to offer commerce technology to other retailers",
+      "expected": "partnership",
+      "predicted": "partnership",
+      "confidence": 0.9658
+    },
+    {
+      "text": "Tesla licenses Full Self-Driving technology to Hyundai Motor Group for integrati",
+      "expected": "partnership",
+      "predicted": "partnership",
+      "confidence": 0.7148
+    },
+    {
+      "text": "Microsoft and Mistral AI sign partnership agreement for Azure cloud deployment o",
+      "expected": "partnership",
+      "predicted": "partnership",
+      "confidence": 0.9842
+    },
+    {
+      "text": "Apple partners with Broadcom on custom 5G modem chip development for future iPho",
+      "expected": "partnership",
+      "predicted": "partnership",
+      "confidence": 0.9591
+    },
+    {
+      "text": "Amazon Web Services and Anthropic announce $4 billion partnership for Claude AI ",
+      "expected": "partnership",
+      "predicted": "partnership",
+      "confidence": 0.9852
+    },
+    {
+      "text": "Ford and SK Innovation form BlueOvalSK joint venture investing $11.4 billion in ",
+      "expected": "partnership",
+      "predicted": "partnership",
+      "confidence": 0.9775
+    },
+    {
+      "text": "Meta and Qualcomm sign multi-year agreement for custom Llama AI chips in Quest h",
+      "expected": "partnership",
+      "predicted": "partnership",
+      "confidence": 0.9801
+    },
+    {
+      "text": "JPMorgan Chase and Visa launch embedded finance platform enabling banking-as-a-s",
+      "expected": "partnership",
+      "predicted": "partnership",
+      "confidence": 0.9227
+    },
+    {
+      "text": "Boeing and Lockheed Martin form joint venture for next-generation military satel",
+      "expected": "partnership",
+      "predicted": "partnership",
+      "confidence": 0.9828
+    },
+    {
+      "text": "Google and Samsung announce seven-year patent cross-licensing agreement covering",
+      "expected": "partnership",
+      "predicted": "partnership",
+      "confidence": 0.9784
+    },
+    {
+      "text": "Eli Lilly partners with Amazon Pharmacy for direct-to-consumer GLP-1 drug delive",
+      "expected": "partnership",
+      "predicted": "partnership",
+      "confidence": 0.968
+    },
+    {
+      "text": "Spotify and Universal Music Group sign landmark revenue-sharing deal restructuri",
+      "expected": "partnership",
+      "predicted": "partnership",
+      "confidence": 0.97
+    },
+    {
+      "text": "Intel and Tower Semiconductor form strategic foundry partnership for specialty c",
+      "expected": "partnership",
+      "predicted": "partnership",
+      "confidence": 0.9796
+    },
+    {
+      "text": "Uber and Waymo expand autonomous ride-hailing partnership to additional US metro",
+      "expected": "partnership",
+      "predicted": "partnership",
+      "confidence": 0.9779
+    },
+    {
+      "text": "TSMC and Sony Semiconductor establish joint venture for specialty chip fabricati",
+      "expected": "partnership",
+      "predicted": "partnership",
+      "confidence": 0.9774
+    },
+    {
+      "text": "Mastercard and JPMorgan partner on blockchain-based cross-border B2B payment set",
+      "expected": "partnership",
+      "predicted": "partnership",
+      "confidence": 0.9797
+    },
+    {
+      "text": "Salesforce and IBM Watson integrate AI capabilities for enterprise customer serv",
+      "expected": "partnership",
+      "predicted": "partnership",
+      "confidence": 0.9379
+    },
+    {
+      "text": "Chevron and Bunge form renewable fuels joint venture investing $2.5 billion in s",
+      "expected": "partnership",
+      "predicted": "partnership",
+      "confidence": 0.9792
+    },
+    {
+      "text": "AMD and Samsung collaborate on custom Radeon GPU integration for next-generation",
+      "expected": "partnership",
+      "predicted": "partnership",
+      "confidence": 0.9697
+    },
+    {
+      "text": "Netflix partners with Microsoft for advertising technology powering its ad-suppo",
+      "expected": "partnership",
+      "predicted": "partnership",
+      "confidence": 0.9778
+    },
+    {
+      "text": "Johnson & Johnson and Legend Biotech expand CAR-T cell therapy manufacturing par",
+      "expected": "partnership",
+      "predicted": "partnership",
+      "confidence": 0.9816
+    },
+    {
+      "text": "Snowflake and NVIDIA partner to enable GPU-accelerated data processing within th",
+      "expected": "partnership",
+      "predicted": "partnership",
+      "confidence": 0.9759
+    },
+    {
+      "text": "BMW Group and Qualcomm sign long-term agreement for next-generation autonomous d",
+      "expected": "partnership",
+      "predicted": "partnership",
+      "confidence": 0.9833
+    },
+    {
+      "text": "Adobe and NVIDIA develop joint AI content creation pipeline integrating Firefly ",
+      "expected": "partnership",
+      "predicted": "partnership",
+      "confidence": 0.9833
+    },
+    {
+      "text": "Costco partners with Uber Eats for same-day delivery of warehouse club products ",
+      "expected": "partnership",
+      "predicted": "partnership",
+      "confidence": 0.9435
+    },
+    {
+      "text": "Moderna and Merck expand personalized cancer vaccine collaboration following pos",
+      "expected": "partnership",
+      "predicted": "partnership",
+      "confidence": 0.9637
+    },
+    {
+      "text": "Cisco and Splunk integrate security operations platforms following acquisition c",
+      "expected": "partnership",
+      "predicted": "partnership",
+      "confidence": 0.9258
+    },
+    {
+      "text": "Toyota and Panasonic restructure Prime Planet Energy joint venture doubling EV b",
+      "expected": "partnership",
+      "predicted": "partnership",
+      "confidence": 0.9498
+    },
+    {
+      "text": "CrowdStrike and AWS deepen strategic partnership for cloud-native security acros",
+      "expected": "partnership",
+      "predicted": "partnership",
+      "confidence": 0.9524
+    },
+    {
+      "text": "Goldman Sachs and Apple explore expansion of financial products partnership beyo",
+      "expected": "partnership",
+      "predicted": "partnership",
+      "confidence": 0.9804
+    },
+    {
+      "text": "Siemens and NVIDIA partner on industrial metaverse platform connecting Xcelerato",
+      "expected": "partnership",
+      "predicted": "partnership",
+      "confidence": 0.9796
+    },
+    {
+      "text": "Rivian and Volkswagen Group announce $5 billion joint venture for shared electri",
+      "expected": "partnership",
+      "predicted": "partnership",
+      "confidence": 0.9823
+    },
+    {
+      "text": "Palantir and Oracle form partnership deploying AIP platform on Oracle Cloud Infr",
+      "expected": "partnership",
+      "predicted": "partnership",
+      "confidence": 0.9861
+    },
+    {
+      "text": "AstraZeneca and Daiichi Sankyo expand antibody-drug conjugate partnership with $",
+      "expected": "partnership",
+      "predicted": "partnership",
+      "confidence": 0.9051
+    },
+    {
+      "text": "Broadcom and Google Cloud announce strategic partnership for mainframe moderniza",
+      "expected": "partnership",
+      "predicted": "partnership",
+      "confidence": 0.9725
+    },
+    {
+      "text": "NIO and CATL sign long-term battery supply agreement securing cell capacity thro",
+      "expected": "partnership",
+      "predicted": "partnership",
+      "confidence": 0.9469
+    },
+    {
+      "text": "Palo Alto Networks and Google Cloud integrate Cortex XSIAM with Chronicle securi",
+      "expected": "partnership",
+      "predicted": "partnership",
+      "confidence": 0.6884
+    },
+    {
+      "text": "General Motors and Samsung SDI announce $3 billion joint venture for US EV batte",
+      "expected": "partnership",
+      "predicted": "partnership",
+      "confidence": 0.9772
+    },
+    {
+      "text": "ServiceNow and Accenture expand alliance for AI-powered enterprise workflow tran",
+      "expected": "partnership",
+      "predicted": "partnership",
+      "confidence": 0.9817
+    },
+    {
+      "text": "Shell and ExxonMobil form joint venture for carbon capture and storage in Gulf C",
+      "expected": "partnership",
+      "predicted": "partnership",
+      "confidence": 0.9783
+    },
+    {
+      "text": "Pinterest partners with Amazon for third-party advertising technology enabling s",
+      "expected": "partnership",
+      "predicted": "partnership",
+      "confidence": 0.9724
+    },
+    {
+      "text": "ARM and NVIDIA extend architecture licensing agreement enabling custom Neoverse ",
+      "expected": "partnership",
+      "predicted": "partnership",
+      "confidence": 0.9744
+    },
+    {
+      "text": "United States imposes comprehensive export controls blocking NVIDIA and AMD AI c",
+      "expected": "geopolitical",
+      "predicted": "geopolitical",
+      "confidence": 0.9774
+    },
+    {
+      "text": "China retaliates against US chip restrictions with export ban on gallium and ger",
+      "expected": "geopolitical",
+      "predicted": "geopolitical",
+      "confidence": 0.9841
+    },
+    {
+      "text": "European Union imposes 45% tariff on Chinese electric vehicle imports following ",
+      "expected": "geopolitical",
+      "predicted": "geopolitical",
+      "confidence": 0.959
+    },
+    {
+      "text": "Russia halts natural gas pipeline flows to Europe through Nord Stream 1 amid esc",
+      "expected": "geopolitical",
+      "predicted": "geopolitical",
+      "confidence": 0.9831
+    },
+    {
+      "text": "Taiwan Strait tensions escalate as China conducts military exercises near TSMC f",
+      "expected": "geopolitical",
+      "predicted": "geopolitical",
+      "confidence": 0.959
+    },
+    {
+      "text": "US Treasury sanctions Russian central bank freezing $300 billion in foreign exch",
+      "expected": "geopolitical",
+      "predicted": "geopolitical",
+      "confidence": 0.9686
+    },
+    {
+      "text": "Japan and Netherlands agree to restrict semiconductor equipment exports to China",
+      "expected": "geopolitical",
+      "predicted": "geopolitical",
+      "confidence": 0.982
+    },
+    {
+      "text": "India bans 59 Chinese mobile applications including TikTok and WeChat citing nat",
+      "expected": "geopolitical",
+      "predicted": "geopolitical",
+      "confidence": 0.9032
+    },
+    {
+      "text": "OPEC+ members led by Saudi Arabia announce surprise production cut of 1.16 milli",
+      "expected": "geopolitical",
+      "predicted": "geopolitical",
+      "confidence": 0.6729
+    },
+    {
+      "text": "US-China trade war escalates with 25% tariffs imposed on $200 billion of Chinese",
+      "expected": "geopolitical",
+      "predicted": "geopolitical",
+      "confidence": 0.9816
+    },
+    {
+      "text": "Ukraine grain export corridor agreement collapses sending wheat futures to 6-mon",
+      "expected": "geopolitical",
+      "predicted": "geopolitical",
+      "confidence": 0.9005
+    },
+    {
+      "text": "European Commission proposes ban on Russian oil imports phased over six months",
+      "expected": "geopolitical",
+      "predicted": "geopolitical",
+      "confidence": 0.922
+    },
+    {
+      "text": "US Commerce Department adds Huawei to Entity List cutting off access to American",
+      "expected": "geopolitical",
+      "predicted": "geopolitical",
+      "confidence": 0.9517
+    },
+    {
+      "text": "China imposes anti-foreign sanctions law retaliating against Western restriction",
+      "expected": "geopolitical",
+      "predicted": "geopolitical",
+      "confidence": 0.9751
+    },
+    {
+      "text": "Houthi rebel attacks on Red Sea shipping force major carriers to suspend transit",
+      "expected": "geopolitical",
+      "predicted": "geopolitical",
+      "confidence": 0.736
+    },
+    {
+      "text": "US executive order restricts American investment in Chinese AI, quantum computin",
+      "expected": "geopolitical",
+      "predicted": "geopolitical",
+      "confidence": 0.8637
+    },
+    {
+      "text": "European energy crisis deepens as Russia reduces gas deliveries through Ukraine ",
+      "expected": "geopolitical",
+      "predicted": "geopolitical",
+      "confidence": 0.9362
+    },
+    {
+      "text": "South Korea and Japan normalize trade relations ending three-year dispute over s",
+      "expected": "geopolitical",
+      "predicted": "geopolitical",
+      "confidence": 0.9503
+    },
+    {
+      "text": "US CHIPS Act allocates $52.7 billion in subsidies for domestic semiconductor man",
+      "expected": "geopolitical",
+      "predicted": "geopolitical",
+      "confidence": 0.9029
+    },
+    {
+      "text": "China launches anti-dumping investigation into Australian wine imports escalatin",
+      "expected": "geopolitical",
+      "predicted": "geopolitical",
+      "confidence": 0.9861
+    },
+    {
+      "text": "Israel-Hamas conflict disrupts submarine cable infrastructure in eastern Mediter",
+      "expected": "geopolitical",
+      "predicted": "geopolitical",
+      "confidence": 0.8376
+    },
+    {
+      "text": "European Union reaches agreement on Carbon Border Adjustment Mechanism taxing im",
+      "expected": "geopolitical",
+      "predicted": "geopolitical",
+      "confidence": 0.8238
+    },
+    {
+      "text": "US designates Chinese biotech companies as entities of concern restricting pharm",
+      "expected": "geopolitical",
+      "predicted": "geopolitical",
+      "confidence": 0.9678
+    },
+    {
+      "text": "India emerges as alternative iPhone manufacturing hub as Apple accelerates suppl",
+      "expected": "geopolitical",
+      "predicted": "geopolitical",
+      "confidence": 0.8649
+    },
+    {
+      "text": "Russia nationalizes Danone and Carlsberg operations seizing $1.5 billion in fore",
+      "expected": "geopolitical",
+      "predicted": "geopolitical",
+      "confidence": 0.9425
+    },
+    {
+      "text": "G7 nations agree to $60 price cap on Russian seaborne crude oil exports",
+      "expected": "geopolitical",
+      "predicted": "geopolitical",
+      "confidence": 0.9551
+    },
+    {
+      "text": "China restricts graphite exports critical for EV battery anodes requiring new ex",
+      "expected": "geopolitical",
+      "predicted": "geopolitical",
+      "confidence": 0.9589
+    },
+    {
+      "text": "US-EU Trade and Technology Council reaches agreement on AI governance standards ",
+      "expected": "geopolitical",
+      "predicted": "geopolitical",
+      "confidence": 0.5636
+    },
+    {
+      "text": "Turkey blocks Sweden's NATO membership bid creating uncertainty for European def",
+      "expected": "geopolitical",
+      "predicted": "geopolitical",
+      "confidence": 0.9766
+    },
+    {
+      "text": "Philippines and China maritime confrontation in South China Sea threatens shippi",
+      "expected": "geopolitical",
+      "predicted": "geopolitical",
+      "confidence": 0.7037
+    },
+    {
+      "text": "US imposes secondary sanctions on entities facilitating Russian oil sales above ",
+      "expected": "geopolitical",
+      "predicted": "geopolitical",
+      "confidence": 0.9514
+    },
+    {
+      "text": "European Commission launches probe into Chinese subsidies for wind turbine manuf",
+      "expected": "geopolitical",
+      "predicted": "geopolitical",
+      "confidence": 0.9557
+    },
+    {
+      "text": "Argentina's new government abolishes currency controls and devalues peso by 54% ",
+      "expected": "geopolitical",
+      "predicted": "geopolitical",
+      "confidence": 0.9566
+    },
+    {
+      "text": "Canada imposes 100% tariff on Chinese-made electric vehicles following US and EU",
+      "expected": "geopolitical",
+      "predicted": "geopolitical",
+      "confidence": 0.9457
+    },
+    {
+      "text": "Myanmar military government seizes $240 million in assets from foreign mining op",
+      "expected": "geopolitical",
+      "predicted": "geopolitical",
+      "confidence": 0.9688
+    },
+    {
+      "text": "US-India trade agreement reduces tariffs on $10 billion of bilateral technology ",
+      "expected": "geopolitical",
+      "predicted": "geopolitical",
+      "confidence": 0.9608
+    },
+    {
+      "text": "Congo conflict escalates near cobalt mining regions threatening 70% of global co",
+      "expected": "geopolitical",
+      "predicted": "geopolitical",
+      "confidence": 0.5
+    },
+    {
+      "text": "Australia cancels French submarine contract in favor of AUKUS nuclear submarine ",
+      "expected": "geopolitical",
+      "predicted": "geopolitical",
+      "confidence": 0.9699
+    },
+    {
+      "text": "Panama Canal Authority implements water conservation surcharges of $300,000 per ",
+      "expected": "geopolitical",
+      "predicted": "geopolitical",
+      "confidence": 0.5338
+    },
+    {
+      "text": "Saudi Arabia threatens to abandon petrodollar agreement considering yuan-denomin",
+      "expected": "geopolitical",
+      "predicted": "geopolitical",
+      "confidence": 0.9803
+    },
+    {
+      "text": "US Department of Commerce restricts export of EUV lithography tools and advanced",
+      "expected": "geopolitical",
+      "predicted": "geopolitical",
+      "confidence": 0.9065
+    },
+    {
+      "text": "European Central Bank warns of financial stability risks from geopolitical fragm",
+      "expected": "geopolitical",
+      "predicted": "geopolitical",
+      "confidence": 0.9555
+    },
+    {
+      "text": "Indonesia bans nickel ore exports to force domestic processing creating supply c",
+      "expected": "geopolitical",
+      "predicted": "geopolitical",
+      "confidence": 0.8899
+    },
+    {
+      "text": "US and allies impose coordinated sanctions on Iranian drone and missile componen",
+      "expected": "geopolitical",
+      "predicted": "geopolitical",
+      "confidence": 0.9804
+    },
+    {
+      "text": "Mexico's near-shoring boom accelerates as companies relocate manufacturing from ",
+      "expected": "geopolitical",
+      "predicted": "geopolitical",
+      "confidence": 0.9298
+    },
+    {
+      "text": "Taiwan passes emergency semiconductor security act restricting TSMC engineers fr",
+      "expected": "geopolitical",
+      "predicted": "geopolitical",
+      "confidence": 0.9115
+    },
+    {
+      "text": "Brexit trade friction causes 25% decline in UK-EU goods trade volume since imple",
+      "expected": "geopolitical",
+      "predicted": "geopolitical",
+      "confidence": 0.8665
+    },
+    {
+      "text": "Ethiopia's Tigray conflict disrupts rare earth mining operations critical for pe",
+      "expected": "geopolitical",
+      "predicted": "supply_disruption",
+      "confidence": 0.6271
+    },
+    {
+      "text": "Japan intervenes in currency markets selling $30 billion to defend yen after sli",
+      "expected": "geopolitical",
+      "predicted": "geopolitical",
+      "confidence": 0.9718
+    },
+    {
+      "text": "US bipartisan legislation proposes revoking China's Permanent Normal Trade Relat",
+      "expected": "geopolitical",
+      "predicted": "geopolitical",
+      "confidence": 0.9482
+    }
+  ]
+}
